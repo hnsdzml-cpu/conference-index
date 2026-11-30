@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Education Sciences Conference Index · 教育学全学科国际学术会议与报告目录索引</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper: #FAF9F6;
+      --surface: #FFFFFF;
+      --ink: #1A1F2B;
+      --ink-muted: #4A5568;
+      --rule: #E2DFD7;
+      --oxford: #1B365D;
+      --burgundy: #7C2D12;
+      --sage: #14532D;
+    }
+    body {
+      font-family: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--paper);
+      color: var(--ink);
+    }
+    .font-serif-academic {
+      font-family: 'Newsreader', 'Noto Serif SC', Georgia, serif;
+    }
+    .font-mono-code {
+      font-family: 'IBM Plex Mono', monospace;
+    }
+    .hairline-b {
+      border-bottom: 1px solid var(--rule);
+    }
+    .hairline-t {
+      border-top: 1px solid var(--rule);
+    }
+    .hairline-all {
+      border: 1px solid var(--rule);
+    }
+    .custom-scroll::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 999px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: transparent;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased">
+
+  <!-- Academic Masthead -->
+  <header class="bg-white/95 backdrop-blur hairline-b sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-4 flex flex-wrap items-center justify-between gap-4">
+      <div>
+        <div class="flex items-center gap-2.5">
+          <span class="inline-block w-2 h-6 bg-[#1B365D]"></span>
+          <h1 class="font-serif-academic text-xl sm:text-2xl font-bold tracking-tight text-[#1A1F2B]">
+            Education Sciences Conference Index
+          </h1>
+          <span class="hidden sm:inline-block text-xs font-mono-code text-[#4A5568] border-l border-[#E2DFD7] pl-2.5">
+            教育学全学科国际学术会议与分论坛报告索引
+          </span>
+        </div>
+        <p class="text-xs text-[#4A5568] mt-1 pl-4">
+          教育综合 · 比较教育 · 学习科学与AI · 高等教育 · 教育测量 · 教育史 · 完整目录按需加载与官方归档
+        </p>
+      </div>
+
+      <div class="flex items-center gap-2 flex-wrap">
+        <div class="flex items-center gap-2 px-3 py-1.5 bg-[#FAF9F6] hairline-all text-xs font-mono-code text-[#1A1F2B]">
+          <span id="sync-dot" class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+          <span id="live-clock-label">SYNC: --</span>
+        </div>
+        <button id="btn-auto-sync-modal" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#FAF9F6] hover:border-[#1B365D] hairline-all text-[#1A1F2B] text-xs font-medium transition cursor-pointer">
+          <i data-lucide="rss" class="w-3.5 h-3.5 text-[#1B365D]"></i>
+          <span>自动抓取源</span>
+        </button>
+        <button id="btn-refresh-live" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 bg-[#1B365D] hover:bg-[#132847] text-white text-xs font-medium transition cursor-pointer">
+          <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
+          <span>立即抓取与刷新</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-10 py-7 flex-1 flex flex-col gap-6">
+
+    <!-- Editorial Metrics Strip -->
+    <section class="grid grid-cols-2 lg:grid-cols-4 gap-4 pb-5 hairline-b">
+      <div class="pr-4 lg:border-r border-[#E2DFD7]">
+        <div class="text-[11px] font-mono-code uppercase tracking-wider text-[#4A5568]">Indexed Venues · 收录平台</div>
+        <div class="mt-1 flex items-baseline gap-2">
+          <span id="kpi-total" class="font-serif-academic text-3xl font-bold text-[#1A1F2B]">0</span>
+          <span class="text-xs text-[#4A5568]">学会与顶尖高校</span>
+        </div>
+      </div>
+      <div class="pr-4 lg:border-r border-[#E2DFD7]">
+        <div class="text-[11px] font-mono-code uppercase tracking-wider text-[#4A5568]">Active CFPs · 开放窗口</div>
+        <div class="mt-1 flex items-baseline gap-2">
+          <span id="kpi-open" class="font-serif-academic text-3xl font-bold text-[#14532D]">0</span>
+          <span class="text-xs text-[#14532D]">投稿 / 注册开放中</span>
+        </div>
+      </div>
+      <div class="pr-4 lg:border-r border-[#E2DFD7]">
+        <div class="text-[11px] font-mono-code uppercase tracking-wider text-[#4A5568]">Next Deadline · 最近截稿</div>
+        <div class="mt-1 flex items-baseline gap-2">
+          <span id="kpi-nearest" class="font-serif-academic text-3xl font-bold text-[#7C2D12]">--</span>
+          <span id="kpi-nearest-name" class="text-xs text-[#4A5568] truncate"></span>
+        </div>
+      </div>
+      <div>
+        <div class="text-[11px] font-mono-code uppercase tracking-wider text-[#4A5568]">Reading List · 我的清单</div>
+        <div class="mt-1 flex items-baseline gap-2">
+          <span id="kpi-saved" class="font-serif-academic text-3xl font-bold text-[#1B365D]">0</span>
+          <span class="text-xs text-[#4A5568]">已收藏会议</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- View Switcher + Filter Controls -->
+    <section class="bg-white hairline-all p-4 sm:p-5 flex flex-col gap-4">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3.5">
+        <div class="flex flex-wrap items-center gap-3">
+          <div id="view-mode-tabs" class="inline-flex bg-[#FAF9F6] hairline-all p-0.5">
+            <button type="button" data-view="table" class="view-tab inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold bg-[#1B365D] text-white cursor-pointer">
+              <i data-lucide="table-2" class="w-3.5 h-3.5"></i>
+              <span>高密度对比表格</span>
+            </button>
+            <button type="button" data-view="timeline" class="view-tab inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium text-[#4A5568] hover:text-[#1A1F2B] cursor-pointer">
+              <i data-lucide="calendar-clock" class="w-3.5 h-3.5"></i>
+              <span>学术日历时间轴</span>
+            </button>
+          </div>
+
+          <div id="org-type-tabs" class="inline-flex bg-[#FAF9F6] hairline-all p-0.5">
+            <button type="button" data-org="all" class="org-tab px-2.5 py-1.5 text-xs font-semibold bg-white text-[#1A1F2B] shadow-xs cursor-pointer">全部来源</button>
+            <button type="button" data-org="society" class="org-tab px-2.5 py-1.5 text-xs font-medium text-[#4A5568] hover:text-[#1A1F2B] cursor-pointer">学术团体</button>
+            <button type="button" data-org="university" class="org-tab px-2.5 py-1.5 text-xs font-medium text-[#4A5568] hover:text-[#1A1F2B] cursor-pointer">顶尖高校</button>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 flex-1 lg:max-w-lg">
+          <div class="relative flex-1">
+            <i data-lucide="search" class="w-4 h-4 text-[#4A5568] absolute left-3 top-1/2 -translate-y-1/2"></i>
+            <input id="search-input" type="text" placeholder="检索会议、报告题目、发言者、单位或摘要..." class="w-full pl-9 pr-3 py-1.5 text-sm bg-[#FAF9F6] hairline-all focus:outline-none focus:border-[#1B365D]" />
+          </div>
+          <select id="status-filter" class="px-3 py-1.5 text-sm bg-[#FAF9F6] hairline-all text-[#1A1F2B] focus:outline-none focus:border-[#1B365D]">
+            <option value="all">全部状态</option>
+            <option value="open">投稿 / 注册开放中</option>
+            <option value="saved">仅看已收藏</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="discipline-pills" class="flex flex-wrap items-center gap-1.5 pt-2 hairline-t">
+        <span class="text-[11px] font-mono-code text-[#4A5568] mr-1">DISCIPLINE:</span>
+        <button type="button" data-discipline="all" class="discipline-pill px-2.5 py-1 text-xs font-medium bg-[#1B365D] text-white cursor-pointer">全部教育学科</button>
+        <button type="button" data-discipline="general" class="discipline-pill px-2.5 py-1 text-xs font-medium bg-[#FAF9F6] hairline-all text-[#4A5568] hover:text-[#1A1F2B] cursor-pointer">教育综合与泛教育学</button>
+        <button type="button" data-discipline="learning_ai" class="discipline-pill px-2.5 py-1 text-xs font-medium bg-[#FAF9F6] hairline-all text-[#4A5568] hover:text-[#1A1F2B] cursor-pointer">学习科学 / AI教育 / LAK</button>
+        <button type="button" data-discipline="comparative" class="discipline-pill px-2.5 py-1 text-xs font-medium bg-[#FAF9F6] hairline-all text-[#4A5568] hover:text-[#1A1F2B] cursor-pointer">比较与国际教育</button>
+        <button type="button" data-discipline="higher_ed" class="discipline-pill px-2.5 py-1 text-xs font-medium bg-[#FAF9F6] hairline-all text-[#4A5568] hover:text-[#1A1F2B] cursor-pointer">高等教育研究</button>
+        <button type="button" data-discipline="measurement" class="discipline-pill px-2.5 py-1 text-xs font-medium bg-[#FAF9F6] hairline-all text-[#4A5568] hover:text-[#1A1F2B] cursor-pointer">教育测量与评估</button>
+        <button type="button" data-discipline="history_uni" class="discipline-pill px-2.5 py-1 text-xs font-medium bg-[#FAF9F6] hairline-all text-[#4A5568] hover:text-[#1A1F2B] cursor-pointer">教育史与高校论坛</button>
+      </div>
+
+      <div id="region-pills" class="flex flex-wrap items-center gap-1.5 pt-2 hairline-t">
+        <span class="text-[11px] font-mono-code text-[#4A5568] mr-1">REGION:</span>
+        <button type="button" data-region="all" class="region-pill px-2.5 py-1 text-xs font-medium bg-[#1B365D] text-white cursor-pointer">全部语区</button>
+        <button type="button" data-region="US" class="region-pill px-2.5 py-1 text-xs font-medium bg-[#FAF9F6] hairline-all text-[#4A5568] hover:text-[#1A1F2B] cursor-pointer">美国 / 北美</button>
+        <button type="button" data-region="UK" class="region-pill px-2.5 py-1 text-xs font-medium bg-[#FAF9F6] hairline-all text-[#4A5568] hover:text-[#1A1F2B] cursor-pointer">英国</button>
+        <button type="button" data-region="Europe" class="region-pill px-2.5 py-1 text-xs font-medium bg-[#FAF9F6] hairline-all text-[#4A5568] hover:text-[#1A1F2B] cursor-pointer">泛欧多边</button>
+        <button type="button" data-region="DACH" class="region-pill px-2.5 py-1 text-xs font-medium bg-[#FAF9F6] hairline-all text-[#4A5568] hover:text-[#1A1F2B] cursor-pointer">德语区</button>
+        <button type="button" data-region="FR_ES" class="region-pill px-2.5 py-1 text-xs font-medium bg-[#FAF9F6] hairline-all text-[#4A5568] hover:text-[#1A1F2B] cursor-pointer">法语 / 西语区</button>
+        <button type="button" data-region="Nordic" class="region-pill px-2.5 py-1 text-xs font-medium bg-[#FAF9F6] hairline-all text-[#4A5568] hover:text-[#1A1F2B] cursor-pointer">北欧</button>
+        <button type="button" data-region="Global" class="region-pill px-2.5 py-1 text-xs font-medium bg-[#FAF9F6] hairline-all text-[#4A5568] hover:text-[#1A1F2B] cursor-pointer">全球 / 亚太拉美</button>
+      </div>
+    </section>
+
+    <!-- Main Content Area (Table View OR Timeline View) -->
+    <section class="flex flex-col gap-3">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span id="result-count" class="text-xs font-mono-code text-[#4A5568]">0 RECORDS</span>
+        <span id="auto-sync-status" class="text-xs font-mono-code text-[#4A5568]">自动抓取状态：已加载本地核心库（点击“自动抓取源”配置云端同步）</span>
+      </div>
+      <div id="main-view-container">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Slide-Over Academic Reading Drawer -->
+  <div id="drawer-backdrop" class="fixed inset-0 bg-slate-900/35 backdrop-blur-[1px] z-40 hidden transition-opacity"></div>
+  <aside id="reading-drawer" class="fixed top-0 right-0 h-full w-full max-w-3xl bg-white shadow-2xl z-50 transform translate-x-full transition-transform duration-200 flex flex-col">
+    <div id="drawer-content" class="flex-1 overflow-y-auto custom-scroll p-6 sm:p-8">
+      <!-- Rendered by JS -->
+    </div>
+  </aside>
+
+  <!-- Auto-Sync Configuration Modal -->
+  <div id="sync-modal-backdrop" class="fixed inset-0 bg-slate-900/40 z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-white hairline-all max-w-lg w-full p-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-3 pb-3 hairline-b">
+        <div>
+          <h3 class="font-serif-academic text-lg font-bold text-[#1A1F2B]">信息自动抓取与云端同步配置</h3>
+          <p class="text-xs text-[#4A5568] mt-0.5">支持每次打开 App 自动拉取 GitHub Actions 定时抓取的最新会议 JSON 源，或接收 Android 原生端抓取推送</p>
+        </div>
+        <button type="button" id="close-sync-modal" class="p-1 text-[#4A5568] hover:text-[#1A1F2B] cursor-pointer">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="mt-4 space-y-3 text-xs">
+        <div>
+          <label for="feed-url-input" class="block font-medium text-[#1A1F2B] mb-1">远程自动抓取数据源 URL (JSON / GitHub Raw)</label>
+          <input id="feed-url-input" type="url" placeholder="https://raw.githubusercontent.com/<你的用户名>/<仓库>/main/www/data/latest.json" class="w-full px-3 py-2 text-xs font-mono-code bg-[#FAF9F6] hairline-all focus:outline-none focus:border-[#1B365D]" />
+          <p class="text-[11px] text-[#4A5568] mt-1">提示：压缩包内已附带 <code class="font-mono-code">scripts/fetch_conferences.py</code> 与 GitHub Actions 自动抓取工作流，部署后填入 Raw 地址即可实现每周全自动抓取更新。</p>
+        </div>
+
+        <div class="flex items-center gap-2 pt-1">
+          <input id="auto-fetch-checkbox" type="checkbox" class="accent-[#1B365D]" />
+          <label for="auto-fetch-checkbox" class="text-xs text-[#1A1F2B]">每次打开页面时自动从该数据源抓取最新会议通知</label>
+        </div>
+
+        <div class="p-3 bg-[#FAF9F6] hairline-all text-[11px] text-[#4A5568] space-y-1">
+          <div><strong class="text-[#1A1F2B]">Android 原生抓取接口已就绪：</strong></div>
+          <div>前端已暴露 <code class="font-mono-code text-[#1B365D]">window.applyRemoteUpdates(records)</code> 与 <code class="font-mono-code text-[#1B365D]">window.fetchRemoteFeed(url)</code>，Muse 封装 APK 时可直接用原生 HTTP 插件抓取学会官网并实时注入。</div>
+        </div>
+      </div>
+
+      <div class="mt-5 pt-4 hairline-t flex items-center justify-end gap-2">
+        <button type="button" id="btn-test-fetch" class="px-3 py-1.5 bg-[#FAF9F6] hairline-all hover:border-[#1B365D] text-xs font-medium text-[#1A1F2B] cursor-pointer">保存并立即抓取</button>
+        <button type="button" id="btn-save-sync" class="px-3.5 py-1.5 bg-[#1B365D] hover:bg-[#132847] text-white text-xs font-medium cursor-pointer">保存设置</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2 bg-[#1A1F2B] text-white text-xs font-medium shadow-lg"></div>
+
+  <script>
+    const BASE_CONFERENCES = [{"id":"ecer","discipline":"general","disciplineLabel":"教育综合","acronym":"ECER 2027","name":"欧洲教育研究大会 (European Conference on Educational Research / EERA)","orgType":"society","orgLabel":"学术团体","region":"Europe","regionLabel":"泛欧多边","language":"英语","sortDate":"2027-01-31","nextDates":"2027-08-31 ~ 2027-09-03","nextDatesNote":"ERC 博士生会前会: 08-30~31","nextVenue":"匈牙利 德布勒森大学","cfpDeadline":"2027-01-31","regStatusLabel":"12 月 1 日开放投稿，至 2027 年 1 月 31 日截止（设 ERC 博士生资助）","isOpenAction":true,"nextThemeOrig":"Learning Communities and Shared Futures in Education","nextThemeZh":"教育中的学习共同体与共享未来","keynotes":["Mel Ainscow (曼彻斯特大学)","Christian Ydesen (苏黎世大学)","A. Lin Goodwin (波士顿学院)","Jo Angouri (华威大学)","Helga Dorner (ELTE)","Krisztián Józsa (塞格德大学)"],"officialUrl":"https://eera-ecer.de/conferences/ecer-2027-debrecen","searchQuery":"\"ECER 2027\" Debrecen EERA call for proposals keynote","pastEditions":[{"year":"2026","edition":"ECER 2026","location":"芬兰 坦佩雷 (Tampere)","themeOrig":"Knowing and Acting: The Changing Conditions and Potentials of Education Research","themeZh":"知与行：教育研究不断变化的条件与潜能","programUrl":"https://eera-ecer.de/ecer-programmes/conference/31/network/897","programLabel":"ECER 2026 NW 23 完整分论坛日程","sessions":[{"type":"主旨报告","speaker":"Katja Brøgger (奥胡斯大学)","titleOrig":"The New Geopolitics of Academic Freedom: Appropriation, Co-optation, and the Reordering of Knowledge in European Higher Education","titleZh":"学术自由的新地缘政治：欧洲高等教育中的知识挪用、吸纳与重构"},{"type":"主旨报告","speaker":"Radhika Gorur (迪肯大学)","titleOrig":"Beyond Impact: Responsible Knowing and Acting in Education Research","titleZh":"超越影响力：教育研究中负责任的认知与行动"},{"type":"主旨报告","speaker":"Hannu Heikkinen (于韦斯屈莱大学)","titleOrig":"Reclaiming Truth in the Age of Hypernarrativity","titleZh":"在超叙事时代重夺真理"},{"type":"主旨报告","speaker":"Pigga Keskitalo (拉普兰大学 & Sámi allaskuvla)","titleOrig":"Ecologies of Knowledge and the Future of Teaching: Sámi Education in Times of Transition","titleZh":"知识生态与教学未来：转型期的萨米教育"},{"type":"主旨报告","speaker":"Peter Kraftl (拉夫堡大学)","titleOrig":"(Re)thinking why matter matters in mainstream and alternative education spaces","titleZh":"重新思考物质性在主流与替代性教育空间中的意义"},{"type":"主旨报告","speaker":"Jan Masschelein (鲁汶大学)","titleOrig":"The study journey as adventurous fieldwork: Regenerating an old form of education research","titleZh":"作为冒险田野的研学之旅：再生一种古老的教育研究形式"},{"type":"ERC 主旨","speaker":"Richard Budd (兰卡斯特大学)","titleOrig":"Making Space for Socially Just Academic Practice","titleZh":"为社会正义的学术实践腾出空间"},{"type":"NW 23 · 23 SES 01 C","speaker":"Elizabeth Agbor Eta, Norma Rudolph, Íris Santos / Xinyi Li / José Fuentes-Salazar (Chair: José Fuentes-Salazar)","titleOrig":"International education policies: Strategizing the SDGs (GloGoEd) · Parallel Governance Logics in China, Flanders, and International Organisations · UNESCO/Orealc in Chile","titleZh":"国际教育政策分论坛：可持续发展目标的全球治理策略 · 中国、弗兰德斯与国际组织教育政策话语的平行治理逻辑 · 智利学校系统中的 UNESCO 技术政治权威"},{"type":"NW 23 · 23 SES 01 B","speaker":"Luca Preite, Lucas Cone, Hanne Knudsen, Flora Petrik, Anna Hogan, Linda Rönnberg, Greg Thompson, Canê Çağlar, Yağmur Mengilli","titleOrig":"Education at the Intersection of Promise, Potential, and Profit-Making (AT/DE/AU/SE/CH)","titleZh":"承诺、潜能与逐利交汇处的教育：奥地利与德国第一代大学生社会流动、澳大利亚与瑞典课后服务市场化、瑞德私立职业教育比较"},{"type":"NW 23 · 23 SES 02 B","speaker":"Anne Julia Klein, Livia Jesacher-Roessler, Xavier Rambla, Krisztián Széll, Sebastian Hösch, Carolina Dahle","titleOrig":"National Educational Equity Policies critically compared across Europe (Hungary, Germany Startchancen, Norway)","titleZh":"欧洲国家教育公平政策批判性比较：匈牙利系统限制、德国 Startchancen 社会指数工具与挪威公平政策制度嵌入"},{"type":"NW 23 · 23 SES 02 A","speaker":"Daria Talanova, Elizaveta Vlasova / Henry Kwok / Peter Milley, Eliane Dulude","titleOrig":"Risks of authoritarian drift: Militarization of Russian Education · Evaluative Power & Securitisation · Populism in Education (2000–2025)","titleZh":"威权化转向风险分论坛：俄罗斯教育军事化记录 · 安全化时代的评估权力与公民教育 · 民粹主义对教育政治影响的 25 年范围综述"},{"type":"NW 23 · 23 SES 05 A","speaker":"Anna Hogan, Greg Thompson, Naomi Barnes / Menie Kourou, Anna Tsatsaroni / Anne Homme, Astrid Tolo","titleOrig":"Teachers navigating policies and technology: GenAI, Curriculum Labour & Teachers' Time Poverty · Governing Education with EdTech","titleZh":"教师应对政策与技术：生成式 AI、课程劳动与教师时间贫困 · 教育科技（EdTech）与福利国家逻辑下的教育治理"},{"type":"NW 23 · 23 SES 05.5 A","speaker":"Jia Li / Aino Rytkönen / Isabelle Gräff / Yuki Tokudome / Ilanit Bar Tov / Sebastian Hösch / Atom Mkhitaryan","titleOrig":"Poster Session: Transferring Germany's Framework Curriculum to China (VET Policy Borrowing) · IELS Early Childhood Assessment · Armenia HE Reform","titleZh":"政策研究海报专场：德国框架课程向中国的职教政策借用挑战 · OECD 儿童早期评估研究 · 德国学校预算去政治化 · 亚美尼亚高教欧洲化改革"},{"type":"NW 23 · 23 SES 08 A","speaker":"Laura Smithers, Taina Saarinen / Laleh Esteki, Amélia Veiga / Rūta Petkutė / Dandan Li","titleOrig":"Higher education politics and policy: Finnish HE Productivity · Decolonial Portuguese HE · Policy Enactment in Chinese and English Universities","titleZh":"高等教育政治与政策：芬兰高教生产力政策 · 葡萄牙高教国际化去殖民视角 · 中英大学政策实施的话语与官僚逻辑比较"},{"type":"NW 23 · 23 SES 08 B","speaker":"Antoni Verger, Clara Fontdevila, Marcelo Marques, Gita Steiner-Khamsi, Anja Giudici, Jane Gingrich, Loic Menzies, Mauro Moschetti","titleOrig":"Tracing Education Policy Change: Theoretical & Methodological Developments in Comparative Analysis of Reforms","titleZh":"追踪教育政策变迁专题：政策扩散强度测量、政党去分流立场演变、话语制度主义与质量保证剧本下的教师改革"},{"type":"NW 23 · 23 SES 14 B","speaker":"Maija Salokangas, Íris Santos, Linda Rönnberg, Kimmo Kuortti, Afsheen Ahmed, Oshie Nishimura-Sahi","titleOrig":"Exporting Excellence, Equality, Happiness, and Cleanness: Critical Observations from Global Education Export (\"Finnish Education\")","titleZh":"输出卓越、平等与幸福：全球教育出口（“芬兰教育”品牌建构与情感技术）的批判性观察"},{"type":"NW 23 · 23 SES 15 B","speaker":"Íris Santos, Elizabeth Agbor Eta, Chocolate Brás, Isaac Paxe, Sai Väyrynen, Elias Pekkola","titleOrig":"International Organisations Inside Out: SDG 4 in Angola · Cameroon Education in Emergencies · Collaborative Autoethnography at UNESCO","titleZh":"国际组织内部剖析：安哥拉 SDG4 指标、喀麦隆紧急状态教育协调、UNESCO 专业学习的协作自民族志"}]},{"year":"2025","edition":"ECER 2025","location":"塞尔维亚 贝尔格莱德 (Belgrade)","themeOrig":"Charting the Way Forward: Education, Research, Potentials and Perspectives","themeZh":"指引前行之路：教育、研究、潜能与视角","programUrl":"https://eera-ecer.de/conferences/ecer-2025-belgrade/ecer-programme","programLabel":"ECER 2025 官方议程页","sessions":[{"type":"EERJ 专题辩论","speaker":"European Educational Research Journal","titleOrig":"The Rise of the Biological and a Neuro-Affective Turn – Implications for European Educational Research?","titleZh":"生物学转向与神经-情感转向的兴起——对欧洲教育研究的启示？","abstractOrig":"Invites critical reflections on how intergovernmental, philanthropic, and edu-business networks facilitate and engage with the biological and neuro-affective turn in European education research.","abstractZh":"批判性反思政府间组织、慈善基金会、教育企业与专家网络如何推动并介入欧洲教育研究中的生物学与神经-情感转向。"},{"type":"大会主旨演讲","speaker":"Aleksandar Baucal (贝尔格莱德大学), Karin Doolan (扎达尔大学), Tünde Kovács Cerović, Gabi Lombardo (EASSH), Ben Williamson (爱丁堡大学), Pavel Zgaga (卢布尔雅那大学)","titleOrig":"6 Keynote Lectures & EERA Keynote Panel on Education, Research, Potentials and Perspectives","titleZh":"六位主旨学者报告与 EERA 大会圆桌对话（涵盖数字教育治理、欧洲社会科学联盟与东南欧高教政策）"}]},{"year":"2024","edition":"ECER 2024","location":"塞浦路斯 尼科西亚 (Nicosia)","themeOrig":"Education in an Age of Uncertainty: Memory and Hope for the Future","themeZh":"不确定时代的教育：面向未来的记忆与希望","programUrl":"https://eera-ecer.de/conferences/ecer-2024-nicosia/ecer-programme","programLabel":"ECER 2024 官方议程页","sessions":[{"type":"EERJ 专题辩论","speaker":"European Educational Research Journal","titleOrig":"The age of the Teacherbot: Artificial Intelligence as the new educational disruption","titleZh":"教师机器人时代：作为新型教育颠覆的人工智能","abstractOrig":"Explores how new educational reforms and AI disrupt the grammar of schooling and substantially restructure teachers' work.","abstractZh":"探讨新兴教育改革与人工智能如何冲击传统学校制度语法并重构教师劳动形态。"},{"type":"大会主旨演讲","speaker":"Andreas Demetriou (塞浦路斯大学), Keri Facer (布里斯托大学), Susana Padeliadu, Marianna Papastephanou, Antoni Verger (UAB), Michalinos Zembylas (塞浦路斯开放大学)","titleOrig":"6 Keynote Lectures & 30 Years of EERA Anniversary Sessions","titleZh":"六场大会主旨报告暨 EERA 成立 30 周年纪念系列专场"}]}]},{"id":"earli","discipline":"learning_ai","disciplineLabel":"学习与教学科学","acronym":"EARLI 2027","name":"欧洲学习与教学研究协会双年会 (EARLI + JURE 青年学者会)","orgType":"society","orgLabel":"学术团体","region":"Europe","regionLabel":"泛欧多边","language":"英语","sortDate":"2026-12-02","nextDates":"2027-08-23 ~ 2027-08-27","nextDatesNote":"JURE 青年学者预会: 08-21~22","nextVenue":"英国 贝尔法斯特女王大学","cfpDeadline":"2026-12-02","regStatusLabel":"投稿即将截稿（2026 年 12 月 2 日截止）","isOpenAction":true,"nextThemeOrig":"Learning and Instruction for Dialogue Across Divides","nextThemeZh":"跨越分歧的对话式学习与教学","keynotes":["Armin Weinberger (EARLI 主席)","Daniel Muijs (大会主席)","9 位国际主旨学者待公布"],"officialUrl":"https://www.earli.org/events/earli2027","searchQuery":"\"EARLI 2027\" Belfast keynote speakers JURE","pastEditions":[{"year":"2025","edition":"第 21 届双年会","location":"奥地利 格拉茨大学 (Graz)","themeOrig":"Realizing Potentials through Education Research","themeZh":"通过教育研究实现潜能","programUrl":"https://www.earli.org/events/earli2025","programLabel":"EARLI 2025 官方档案","sessions":[{"type":"WERA 特邀专题","speaker":"World Education Research Association","titleOrig":"WERA Invited Symposium: Realizing Potentials – Global Challenges in Education Research (Equity, Justice & Inclusion)","titleZh":"WERA 特邀专题：实现潜能——教育研究中的全球挑战（公平、正义与全纳）"},{"type":"青年学者会前会","speaker":"29th JURE Conference","titleOrig":"JURE 2025 Pre-Conference: Empirical & Design-Based Research Workshops for Doctoral Researchers","titleZh":"第 29 届 JURE 青年学者预会：面向博士生的实证研究与基于设计的研究工作坊"}]},{"year":"2023","edition":"第 20 届双年会","location":"希腊 塞萨洛尼基 (Thessaloniki)","themeOrig":"Education as a Hope in Uncertain Times","themeZh":"不确定时代作为希望的教育","programUrl":"https://earli.org/events/EARLI2023","programLabel":"EARLI 2023 官方档案","sessions":[{"type":"WERA 比较专题","speaker":"Daniel Ansari 等 & WERA Task Force","titleOrig":"Keynote Lectures & WERA Global Research in Extended Education Symposium (\"All-day schools\" in Germany, Australia & UK)","titleZh":"主旨演讲与 WERA 延伸教育专题（德国全天候学校、澳大利亚校外托管与英国课后时间比较研究）"}]}]},{"id":"ssre","discipline":"general","disciplineLabel":"教育综合","acronym":"SSRE / SGBF 2027","name":"瑞士教育研究学会多语年会 (Swiss Society for Research in Education)","orgType":"society","orgLabel":"学术团体","region":"DACH","regionLabel":"德语区 / 法语区","language":"法 / 德 / 意 / 英","sortDate":"2026-12-15","nextDates":"2027-06-28 ~ 2027-06-30","nextDatesNote":"设博士生会前工作坊","nextVenue":"瑞士 日内瓦大学","cfpDeadline":"2026-12-15","regStatusLabel":"投稿开放中，至 2026 年 12 月 15 日截止（支持英语投稿）","isOpenAction":true,"nextThemeOrig":"Qualité des interventions éducatives / Qualität pädagogischer Massnahmen","nextThemeZh":"教育干预的质量：系统与实践的转型（PISA、学习分析与生成式 AI 视角）","keynotes":["设博士生会前工作坊 (Pré-conférence pour la relève)","欧洲多语教育政策学者"],"officialUrl":"https://www.unige.ch/ssre2027/","searchQuery":"\"SSRE\" OR \"SGBF\" 2027 Geneva call for proposals","pastEditions":[{"year":"2026","edition":"2026 年会","location":"瑞士 圣加仑 (PH St. Gallen)","themeOrig":"Bildung für eine lebenswerte Zukunft","themeZh":"面向宜居未来的教育","programUrl":"https://www.sagw.ch/de/sgbf/jahreskongresse","programLabel":"SGBF 历届年会官方总览","sessions":[{"type":"多语核心议题","speaker":"SGBF × SGL","titleOrig":"Education for Sustainable Futures · Federal-Cantonal Governance · Teacher Education","titleZh":"面向可持续未来的教育 · 联邦与州级教育治理 · 教师教育转型"}]},{"year":"2025","edition":"2025 年会","location":"瑞士 卢塞恩 (PH Luzern)","themeOrig":"Bildung in einer diversen und komplexen Welt","themeZh":"多元与复杂世界中的教育","programUrl":"https://www.sgbf2025.ch/_Resources/Persistent/f/7/b/5/f7b5c6c5fa6b57b9b6fe6d33906aed3c0573b0aa/SGBF_Kongressbrosch%C3%BCre_2025_DE.pdf","programLabel":"SGBF 2025 完整会议手册 PDF","sessions":[{"type":"官方完整日程册","speaker":"卢塞恩高等师范学院 (PH Luzern)","titleOrig":"Complete Congress Programme Brochure (Keynotes, Symposia, Preconference & Parallel Tracks in DE/FR/EN)","titleZh":"完整会议议程手册（含全部德/法/英平行分论坛、专题研讨会与青年学者预会报告目录）"}]},{"year":"2024","edition":"2024 年会","location":"瑞士 洛迦诺 (SUPSI Locarno)","themeOrig":"Transversale Kompetenzen in der allgemeinen und beruflichen Bildung: vom Diskurs zur Praxis","themeZh":"普通教育与职业教育中的跨领域能力：从话语到实践","programUrl":"https://www.sagw.ch/de/sgbf/jahreskongresse","programLabel":"SGBF 2024 档案","sessions":[{"type":"职业与普通教育比较","speaker":"SGBF × EHB × SGL","titleOrig":"Transversal Competences in General vs. Vocational Education and Training","titleZh":"瑞士双元制职业教育与普通教育中的跨领域核心素养比较"}]}]},{"id":"penn_gse","acronym":"Penn GSE 论坛","name":"宾夕法尼亚大学教育民族志研究论坛 (Ethnography in Education Research Forum)","orgType":"university","orgLabel":"顶尖高校","region":"US","regionLabel":"美国 / 北美","language":"英语","sortDate":"2027-01-18","nextDates":"2027-02-05 ~ 2027-02-06","nextDatesNote":"参会注册至 2027-01-18","nextVenue":"美国 费城宾夕法尼亚大学","cfpDeadline":"2027-01-18","regStatusLabel":"参会注册开放中，至 2027 年 1 月 18 日截止","isOpenAction":true,"nextThemeOrig":"Worlds in the Making: Ethnography, Possibility and Finding Hope in the Field","nextThemeZh":"生成中的世界：民族志、可能性与在田野中寻找希望","keynotes":["Roberto G. Gonzales (Penn GSE 论坛领衔学者)","特邀主题演讲嘉宾待公布"],"officialUrl":"https://www.gse.upenn.edu/our-expertise/ethnography-education-research-forum","searchQuery":"\"Ethnography in Education Research Forum\" \"Penn GSE\" 2027 schedule","pastEditions":[{"year":"2026","edition":"第 47 届论坛","location":"美国 费城 Penn GSE","themeOrig":"Educational Ethnography & Critical Inquiry Across Contexts","themeZh":"跨语境下的教育民族志与批判性探究","programUrl":"https://www.gse.upenn.edu/our-expertise/ethnography-education-research-forum","programLabel":"Penn GSE 论坛官网","sessions":[{"type":"常设核心赛道","speaker":"Center for Urban Ethnography (Penn GSE)","titleOrig":"Youth & Politics of Aspiration · Institutional Ethnography · Digital & Global Temporalities · Affective Labor of the Field","titleZh":"青年与抱负政治 · 制度民族志 · 数字与全球时间性 · 田野中的情感劳动"}]},{"year":"2025","edition":"第 46 届论坛","location":"美国 费城 Penn GSE","themeOrig":"Engaged Ethnography & Practitioner Inquiry in Education","themeZh":"教育中的参与式民族志与实践者探究","programUrl":"https://www.gse.upenn.edu/our-expertise/ethnography-education-research-forum","programLabel":"Penn GSE 论坛官网","sessions":[{"type":"经典专场","speaker":"Practitioner Inquiry Day (1987年创办)","titleOrig":"Practitioner Inquiry Day & Cross-Generational Ethnographer Dialogues","titleZh":"实践者探究日与跨代际教育民族志学者工作坊"}]},{"year":"2024","edition":"第 45 届论坛","location":"美国 费城 Penn GSE","themeOrig":"Ethnography, Language Policy & Social Justice","themeZh":"民族志、语言政策与社会正义","programUrl":"https://www.gse.upenn.edu/our-expertise/ethnography-education-research-forum","programLabel":"Penn GSE 论坛官网","sessions":[{"type":"特色方向","speaker":"Nancy H. Hornberger (Penn GSE)","titleOrig":"Ethnography of Language Policy, Bilingualism, Biliteracy & Indigenous Education Revitalization","titleZh":"语言政策民族志、双语教育、双语读写能力与原住民语言振兴比较研究"}]}]},{"id":"bera","discipline":"general","disciplineLabel":"教育综合","acronym":"BERA 2027","name":"英国教育研究协会年会 (British Educational Research Association)","orgType":"society","orgLabel":"学术团体","region":"UK","regionLabel":"英国","language":"英语","sortDate":"2027-01-31","nextDates":"2027-09-14 ~ 2027-09-16","nextDatesNote":"摘要投稿至 2027-01-31","nextVenue":"英国 曼彻斯特大学","cfpDeadline":"2027-01-31","regStatusLabel":"摘要投稿开放中，至 2027 年 1 月 31 日截止","isOpenAction":true,"nextThemeOrig":"BERA Annual Conference 2027 (Panels: Literacy, Social Media & Youth, Poverty & Social Justice)","nextThemeZh":"2027 BERA 年度大会（三大主旨专题：素养教育、社交媒体与青少年未来、贫困与社会正义）","keynotes":["Sonia Livingstone (LSE 教授/FBA)","Teresa Cremin (开放大学 CBE)","Jessica Ringrose (UCL IOE)","Deevia Bhana","John McKendrick","Kate Hoskins"],"officialUrl":"https://www.bera.ac.uk/conference/bera-conference-2027","searchQuery":"\"BERA Conference 2027\" Manchester abstract submission keynote","pastEditions":[{"year":"2026","edition":"2026 年会","location":"英国 曼彻斯特大学","themeOrig":"BERA Annual Conference 2026","themeZh":"2026 英国教育研究协会年会","programUrl":"https://www.bera.ac.uk/conference/bera-conference-2026","programLabel":"BERA 2026 会议档案","sessions":[{"type":"主席致辞与报告","speaker":"Mhairi C Beaton (BERA 主席) / 格林威治大学教育系等","titleOrig":"Presidential Address · Memory-Responsive Teaching pedagogies as anti-racist practices in schools · Educational Research & Policy-Making SIG","titleZh":"主席致辞 · 记忆回应式教学作为反种族主义实践 · 教育研究与教育政策制定 SIG 专场"}]},{"year":"2025","edition":"2025 年会","location":"英国 萨塞克斯大学 (Sussex)","themeOrig":"BERA Annual Conference 2025","themeZh":"2025 英国教育研究协会年会","programUrl":"https://www.bera.ac.uk/conference/bera-conference-2025","programLabel":"BERA 2025 会议档案","sessions":[{"type":"主旨演讲与报告","speaker":"Dianne Gereluk, Alison Philips / 英国高校代表团 (1,000+ 人)","titleOrig":"Keynote Lectures · Barriers to engagement for Black British postgraduate researchers · ePoster 5-minute flash sessions","titleZh":"主旨演讲 · 少数族裔研究生科研参与障碍研究 · 电子海报 5 分钟快闪报告专场"}]},{"year":"2024","edition":"2024 年会暨 WERA 专题会","location":"英国 曼彻斯特大学","themeOrig":"BERA Conference 2024 and WERA Focal Meeting","themeZh":"2024 BERA 年会暨世界教育研究协会（WERA）焦点会议","programUrl":"https://www.bera.ac.uk/past-conferences","programLabel":"BERA 历届会议档案","sessions":[{"type":"联合焦点会","speaker":"BERA × WERA (近 2,000 名代表)","titleOrig":"Joint WERA Focal Meeting Symposia on Comparative Policy, Teacher Education & Decolonising Curricula","titleZh":"与世界教育研究协会联合举办的比较政策、教师教育与课程去殖民化大型专题会"}]}]},{"id":"sree","discipline":"general","disciplineLabel":"实证教育研究","acronym":"SREE","name":"教育效果研究学会 (Society for Research on Educational Effectiveness)","orgType":"society","orgLabel":"学术团体","region":"US","regionLabel":"美国 / 北美","language":"英语","sortDate":"2026-09-30","nextDates":"2026 年会已举办 · 2027 届次见官网","nextDatesNote":"","nextVenue":"","cfpDeadline":"","regStatusLabel":"2026 年会完整议程已收录（383 条，含海报）；2027 届次以官网为准","isOpenAction":false,"nextThemeOrig":"","nextThemeZh":"","keynotes":[],"officialUrl":"https://www.sree.org","searchQuery":"\"SREE\" conference Society for Research on Educational Effectiveness","pastEditions":[{"year":"2026","edition":"SREE 2026","location":"","themeOrig":"","themeZh":"","programUrl":"https://www.sree.org/assets/detailed_programme%202026%209.22.pdf","programLabel":"官方详细议程 PDF（全量）","sessions":[]}]},{"id":"seec","discipline":"comparative","disciplineLabel":"比较教育","acronym":"SEEC 2027","name":"西班牙暨伊比利亚美洲比较教育大会 (Sociedad Española de Educación Comparada)","orgType":"society","orgLabel":"学术团体","region":"FR_ES","regionLabel":"法语 / 西语区","language":"西 / 葡 / 英","sortDate":"2027-03-01","nextDates":"2027-07-06 ~ 2027-07-09","nextDatesNote":"投稿至 2027-03-01（支持英语）","nextVenue":"西班牙 瓦伦西亚大学","cfpDeadline":"2027-03-01","regStatusLabel":"投稿开放中，至 2027 年 3 月 1 日截止（支持英语摘要）","isOpenAction":true,"nextThemeOrig":"Educación para la Ciudadanía Mundial y Formación del Profesorado. Perspectivas internacionales en un mundo interdependiente","nextThemeZh":"全球公民教育与教师培养：相互依存世界中的国际视角","keynotes":["西班牙与拉美比较教育学会理事会学者","UNESCO / OEI / OECD 框架研究专家"],"officialUrl":"https://seec.com.es/congresos-de-la-seec/","searchQuery":"\"SEEC\" \"Valencia\" 2027 \"Educación Comparada\"","pastEditions":[{"year":"2025","edition":"第 19 届全国大会","location":"西班牙 马德里自治大学 (UAM)","themeOrig":"Educación Glocal y nuevos espacios de formación","themeZh":"全球本土化（Glocal）教育与新型培养空间","programUrl":"https://seec.com.es/congresos-de-la-seec/","programLabel":"SEEC 历届大会与论文集","sessions":[{"type":"大会报告规模","speaker":"Javier M. Valle, Jesús Manso (马德里自治大学 GIPES)","titleOrig":"7 Parallel Symposia & 148 Papers on Supranational Education Policies & Glocal Learning Spaces (195 Delegates)","titleZh":"7 场平行专题研讨与 148 篇论文：超国家教育政策与全球本土化学习空间（195 名参会者）"}]},{"year":"2023","edition":"第 18 届全国大会","location":"西班牙 瓦伦西亚天主教大学","themeOrig":"La educación comparada y supranacional ante la formación de una ciudadanía global, democrática e intercultural","themeZh":"面向全球、民主与跨文化公民培养的比较教育与超国家教育","programUrl":"https://seec.com.es/congresos-de-la-seec/","programLabel":"SEEC 2023 专题与视频档案","sessions":[{"type":"核心议题轴","speaker":"Tamar Shuali (UCV), Javier M. Valle (UAM) & EU/CoE/UNESCO/OECD 专家","titleOrig":"Comparative analysis of international competence frameworks & Competences for a Democratic Culture (CDC)","titleZh":"欧盟、欧洲委员会、UNESCO 与 OECD 国际胜任力框架及民主文化胜任力（CDC）比较分析"}]},{"year":"2022","edition":"第 17 届全国大会","location":"西班牙 巴塞罗那大学 (UB/UAB)","themeOrig":"¿Hacia dónde va la educación? Aportes desde la educación comparada","themeZh":"教育去向何方？来自比较教育的贡献","programUrl":"https://seec.com.es/congresos-de-la-seec/","programLabel":"SEEC 2022 论文集下载","sessions":[{"type":"大会论文集","speaker":"Jordi Pàmies (UAB), Enric Prats (UB) · 16 个平行专题","titleOrig":"Libro de Actas: Political, Economic & Cultural Interrelations and Educational Equity (16 Hybrid Symposia)","titleZh":"大会论文集（16 个混合专题）：政治经济文化交织下的教育公平与不平等"}]}]},{"id":"nera","discipline":"general","disciplineLabel":"教育综合","acronym":"NERA 2027","name":"北欧教育研究协会年会 (Nordic Educational Research Association)","orgType":"society","orgLabel":"学术团体","region":"Nordic","regionLabel":"北欧","language":"英语 / 北欧语","sortDate":"2027-03-10","nextDates":"2027-03-10 ~ 2027-03-12","nextDatesNote":"早鸟注册至 2027-01-12","nextVenue":"挪威 特罗姆瑟大学 (UiT)","cfpDeadline":"2026-11-10","regStatusLabel":"11 月 30 日公布评审结果，早鸟注册至 2027 年 1 月 12 日","isOpenAction":false,"nextThemeOrig":"Navigating Change, Risk and Resilience in Uncertain Times","nextThemeZh":"不确定时代下的变革、风险与韧性","keynotes":["Vanessa Andreotti (维多利亚大学)","Michalinos Zembylas (塞浦路斯开放大学)","Jon-Håkon Schultz (UiT)"],"officialUrl":"https://site.uit.no/nera2027/","searchQuery":"\"NERA 2027\" Tromsø registration programme","pastEditions":[{"year":"2026","edition":"2026 年会","location":"丹麦 奥胡斯 (Aarhus)","themeOrig":"Courage and Agency in Education","themeZh":"教育中的勇气与能动性","programUrl":"https://nfpf.net/nera-network-23/2025/10/15/call-for-papers-for-aarhus-2026/","programLabel":"NERA 2026 网络征稿目录","sessions":[{"type":"NW 23 & 25 代表发言","speaker":"Osa Lundberg (马尔默大学) 等","titleOrig":"Fostering racial literacy and anti-racist competencies in Nordic teacher education","titleZh":"在北欧教师教育中培育种族素养与反种族主义胜任力"}]},{"year":"2025","edition":"2025 年会","location":"芬兰 赫尔辛基大学","themeOrig":"Pedagogy of Hope: Gratitude, Diversity, and Sustainability in Education","themeZh":"希望教育学：教育中的感恩、多样性与可持续性","programUrl":"https://www.helsinki.fi/assets/drupal/2025-05/NERA25Helsinki_Abstractbook_papers_posters.pdf","programLabel":"赫尔辛基 2025 完整摘要集 PDF (637页)","sessions":[{"type":"NW 1 · 教育测量","speaker":"Erika Majoros (瑞典 于默奥大学 Umeå University)","titleOrig":"Comparability and fairness issues related to mode effects in IEA studies: The case of Sweden","titleZh":"IEA 国际测评中施测模式效应的可比性与公平性问题：以瑞典 PIRLS 2021 与 TIMSS 2019 为例","abstractOrig":"Investigates comparability of paper-based (PBA) vs. computer-based assessment (CBA) in PIRLS 2021 and TIMSS 2019 using Swedish bridge sample data and mixed-effects IRT modeling.","abstractZh":"利用瑞典四年级桥接样本数据与混合效应项目反应理论（IRT）模型，检验纸笔测试向机考转型过程中的分布、构念与预测等价性。"},{"type":"NW 1 · 教育测量","speaker":"Panagiotis Patsis (瑞典 哥德堡大学 University of Gothenburg)","titleOrig":"Longitudinal influence of socio-economic and migration background on academic achievement in Sweden","titleZh":"社会经济地位与移民背景对瑞典学生学业成绩的纵向影响","abstractOrig":"Analyzes Swedish ETF 2004 cohort (N=9437) across grades 6, 8, and 9 using mixed-effects regression to examine SES and migration background interactions on GPA.","abstractZh":"基于瑞典纵向追踪项目 ETF 2004 队列（样本量 9,437）6–9 年级数学、瑞典语和英语成绩，利用混合效应模型揭示家庭背景与移民身份的交互效应。"},{"type":"NW 1 · 教育测量","speaker":"Mark Elliott & Paula Buttery (英国 剑桥大学 University of Cambridge)","titleOrig":"Addressing non-uniform rater effects with extended many-facet Rasch models: A case study","titleZh":"利用扩展多面 Rasch 模型解决表现性评价中的非均匀评分者效应","abstractOrig":"Applies extended matrix MFRM analysis anchored to gold-standard raters to isolate static non-uniform rater effects (halo, central tendency, restriction of range).","abstractZh":"通过锚定“金标准”评分者，将扩展矩阵多面 Rasch 模型应用于真实测评数据集，分离光环效应与趋中效应等评分偏差。"},{"type":"NW 1 · 教育测量","speaker":"Maria Njølstad Vonen (挪威 NIFU 北欧创新、研究与教育研究所)","titleOrig":"The role of external examiners in Norwegian secondary schools' oral exams","titleZh":"外部考官在挪威中学口试中的角色研究","abstractOrig":"Conversation analytic study of 39 video-recorded oral exams in Norwegian lower and upper secondary schools categorizing external examiners' contributions.","abstractZh":"基于 39 场挪威初高中口试录像的会话分析，将外部考官话语归纳为第三位置确认、受邀追问与非受邀发起三类，提出修订国家口试指南建议。"},{"type":"NW 2 · 艺术与文化","speaker":"Yung Chi Yang, Guan Ze Liao (台湾 清华大学 National Tsing Hua University)","titleOrig":"Exploring Elementary Students' Prompt Modification Strategies in AI Text-to-Image Generation: A Mixed-Methods Study with Eye-tracking Analysis","titleZh":"小学生在 AI 文生图中的提示词修改策略：结合眼动追踪的混合方法研究","abstractOrig":"8-month DBR study with 155 Grade 6 students using DALL-E 3 and eye-tracking (n=11), identifying 8 prompt modification strategies within TPACK.","abstractZh":"历时 8 个月对 155 名六年级学生开展基于设计的研究（DBR），结合眼动追踪识别出澄清、简化、场景重构等 8 类提示词修改策略。"},{"type":"NW 2 · 艺术与文化","speaker":"Xiazhen Liu, Mari Tervaniemi, Minna Huotilainen (芬兰 赫尔辛基大学 University of Helsinki)","titleOrig":"Interactions Between Music and Learning Chinese as a Foreign Language","titleZh":"音乐与作为外语的汉语学习之间的交互作用","abstractOrig":"Longitudinal EEG (MMN) intervention study following Finnish primary school learners of Mandarin Chinese to test music-enriched lexical tone learning.","abstractZh":"针对芬兰小学汉语学习者开展为期一学年的纵向干预与脑电失匹配负波（MMN）实验，验证音乐强化教学对声调词汇习得的促进作用。"},{"type":"NW 2 · 艺术与文化","speaker":"Hanna Ahrenby (瑞典 于默奥大学 Umeå University)","titleOrig":"Renegotiation of subject content","titleZh":"学科内容的再协商：北欧新公共管理背景下的艺术课程政策实施","abstractOrig":"Uses Bernstein's pedagogical device theory and 10-month interviews with art teachers and National Agency officials to examine curriculum recontextualization.","abstractZh":"运用伯恩斯坦“教学装置”理论与为期 10 个月的课程实施访谈，揭示在新公共管理（NPM）压力下教师如何通过再语境化保留课程自主空间。"},{"type":"NW 3 · 早期教育","speaker":"Farhana Borg (瑞典 达拉纳大学 Dalarna University)","titleOrig":"Education for Sustainability at Eco- and Non-Eco-Certified Preschools in Sweden","titleZh":"瑞典生态认证与非生态认证幼儿园中的可持续发展教育比较","abstractOrig":"Mixed-methods study of 403 children, 585 teachers, and 50 principals across 50 Swedish preschools comparing Whole School Approach to sustainability.","abstractZh":"在瑞典 50 所幼儿园（403 名幼儿、585 名教师、50 名园长）开展混合方法调查，对比生态认证对园长全校可持续发展领导力的影响。"},{"type":"NW 3 · 早期教育","speaker":"Katri Pardon, Lotta Uusitalo, Lassi Lavanti, Arniika Kuusisto (芬兰 赫尔辛基大学)","titleOrig":"What is important in life? The role of social relationships in building existential resilience in young children","titleZh":"生命中什么最重要？社会关系在建构幼儿存在韧性中的作用","abstractOrig":"Investigates 5–7-year-old children's (n=21) worldviews and existential resilience in Finnish ECEC using digital storytelling and life-history interviews.","abstractZh":"采用数字叙事与生命史访谈，考察芬兰 5–7 岁幼儿在多元世界观背景下如何通过社会联结建构应对焦虑的存在韧性。"}]},{"year":"2024","edition":"2024 年会","location":"瑞典 马尔默大学","themeOrig":"Educational Encounters: Desires, Adventures and Differences","themeZh":"教育相遇：渴望、探索与差异","programUrl":"https://nfpf.net/2023/06/16/nera-2024-conference-at-malmo-university/","programLabel":"NERA 2024 官方档案","sessions":[{"type":"专题研讨","speaker":"马尔默大学 / 隆德大学 / Østfold","titleOrig":"Intercultural encounters as educational adventures · Doing diversity in a predominantly white privileged preschool","titleZh":"作为教育探索的跨文化相遇 · 在北欧学前教育机构中实践多样性与去中心化"}]}]},{"id":"gebf","discipline":"general","disciplineLabel":"实证教育研究","acronym":"GEBF 2027","name":"德国实证教育研究学会年会 (Gesellschaft für Empirische Bildungsforschung)","orgType":"society","orgLabel":"学术团体","region":"DACH","regionLabel":"德语区","language":"德语 / 英语","sortDate":"2027-03-15","nextDates":"2027-03-15 ~ 2027-03-17","nextDatesNote":"青年学者日: 03-17~18","nextVenue":"德国 伍珀塔尔大学","cfpDeadline":"2026-11-01","regStatusLabel":"2027 年会筹备中，可关注早鸟注册与青年学者日","isOpenAction":false,"nextThemeOrig":"Nachhaltige Bildung – Welchen Beitrag kann die interdisziplinäre empirische Bildungsforschung leisten?","nextThemeZh":"可持续教育——跨学科实证教育研究能做出何种贡献？","keynotes":["Tina Seidel (GEBF 主席)","历届标杆学者：Petra Stanat、Heike Solga、Gerd Gigerenzer"],"officialUrl":"https://www.gebf-ev.de/","searchQuery":"\"GEBF 2027\" Wuppertal Programm","pastEditions":[{"year":"2026","edition":"第 13 届年会","location":"德国 慕尼黑工业大学 (TU München)","themeOrig":"Bildungsforschung für technologiebedingte gesellschaftliche Entwicklungen","themeZh":"面向技术驱动社会发展的教育研究","programUrl":"https://www.gebf-ev.de/","programLabel":"GEBF 官方公告与立场文件","sessions":[{"type":"终身成就奖与主旨","speaker":"Petra Stanat (IQB 院长)","titleOrig":"Educational Monitoring, Quality & Justice · Joint GEBF-AEPF Position Paper on Open Science","titleZh":"教育监测、质量与正义 · 实证教育研究开放科学联合声明"}]},{"year":"2025","edition":"第 12 届年会","location":"德国 曼海姆大学 (Univ. Mannheim)","themeOrig":"Bildung als Schlüssel für gesellschaftliche Herausforderungen","themeZh":"作为社会挑战关键钥匙的教育","programUrl":"https://www.gebf-ev.de/","programLabel":"GEBF 2025 主旨录像与档案","sessions":[{"type":"主旨圆桌","speaker":"Heike Solga (WZB), Emilia Del Bono (Essex) (1,300+ 与会者)","titleOrig":"Interdisciplinary Empirical Education Research: Sociology, Economics & Psychology Perspectives","titleZh":"跨学科实证教育研究：教育社会学、教育经济学与教育心理学的对话"}]},{"year":"2024","edition":"第 11 届年会","location":"德国 波茨坦大学 (Univ. Potsdam)","themeOrig":"Bildung verstehen – Zukunft gestalten","themeZh":"理解教育——塑造未来","programUrl":"https://www.gebf-ev.de/","programLabel":"GEBF 历届档案","sessions":[{"type":"方法与数据专题","speaker":"NEPS 国家教育追踪调查网络","titleOrig":"Large-Scale Longitudinal Surveys (NEPS), School Access & Digital Literacy","titleZh":"大型教育追踪调查（NEPS）、学校数据获取与数字素养评估"}]}]},{"id":"cies","discipline":"comparative","disciplineLabel":"比较与国际教育","acronym":"CIES 2027","name":"国际与比较教育学会年会 (Comparative and International Education Society)","orgType":"society","orgLabel":"学术团体","region":"US","regionLabel":"美国 / 北美","language":"英语","sortDate":"2027-04-03","nextDates":"2027-04-03 ~ 2027-04-07","nextDatesNote":"含线上场次","nextVenue":"美国 威斯康星州麦迪逊","cfpDeadline":"2026-09-03","regStatusLabel":"投稿已截稿，参会注册与房间拼住开放中","isOpenAction":false,"nextThemeOrig":"Reimagining Life: Education for Planetary Justice","nextThemeZh":"重塑生命：面向行星正义的教育——修复、团结与抗争的实践","keynotes":["Arundhati Roy (Kneller 冠名讲座)","Robin D. G. Kelley (UCLA)","Miriam Lang","Sangeeta Kamat"],"officialUrl":"https://www.cies2027.org/","searchQuery":"\"CIES 2027\" OR \"CIES 2028\" comparative education conference keynote","pastEditions":[{"year":"2026","edition":"第 70 届年会","location":"美国 旧金山 / 线上","themeOrig":"Re-examining Education and Peace in a Divided World","themeZh":"在分裂的世界中重新审视教育与和平","programUrl":"https://www.norrageducation.org/norrag-at-cies-2026/","programLabel":"CIES 2026 政策专题动态","sessions":[{"type":"专题赛道","speaker":"Frank Adamson (加州州立大学), Carol Anne Spreen (NYU) 等","titleOrig":"21st Century Educational Alternatives: Confronting Racial Capitalism, Patriarchy, Militarism, and the Climate Crisis","titleZh":"21 世纪教育替代方案：直面种族资本主义、父权制、军国主义与气候危机"},{"type":"政策圆桌","speaker":"NORRAG / KIX EMAP / INEE","titleOrig":"Global Education Governance, Innovative Financing & Education in Emergencies (EiE)","titleZh":"全球教育治理、创新融资与危机及紧急状态下的教育（EiE）"}]},{"year":"2025","edition":"第 69 届年会","location":"美国 芝加哥","themeOrig":"Envisioning Education in a Digital Society","themeZh":"构想数字社会中的教育","programUrl":"https://www.scribd.com/document/945421522/V5-WEB-ProgramBook-CIES25-Converted","programLabel":"CIES 2025 完整会议手册 PDF","sessions":[{"type":"大会全会与 SIG","speaker":"CIES 主席团 & 50+ 专题兴趣小组","titleOrig":"Presidential Address · Keynote Address · East Asia SIG · Higher Education SIG · Globalization & Education SIG Panels","titleZh":"主席致辞与主旨演讲 · 东亚教育 SIG · 高等教育 SIG · 全球化与教育 SIG 等千余场报告（详见官方手册 PDF）"}]},{"year":"2024","edition":"第 68 届年会","location":"美国 迈阿密","themeOrig":"The Power of Protest","themeZh":"抗争的力量","programUrl":"https://img1.wsimg.com/blobby/go/a6d3f4ca-87b6-4ad7-b866-218fee0de1a4/finalart_prog_cies24.pdf","programLabel":"CIES 2024 完整日程手册 PDF","sessions":[{"type":"核心议题与圆桌","speaker":"CIES 大会委员会 / IIEP-UNESCO / IEA","titleOrig":"How do counter-protest strategies place limits on democratic engagement? · Attacks on Public Education & Academic Freedom","titleZh":"反抗议策略如何限制教育中的民主参与？· IIEP-UNESCO 与 IEA 跨国数据专题及公共教育学术自由圆桌"}]}]},{"id":"aera","discipline":"general","disciplineLabel":"教育综合","acronym":"AERA 2027","name":"美国教育研究协会年会 (American Educational Research Association)","orgType":"society","orgLabel":"学术团体","region":"US","regionLabel":"美国 / 北美","language":"英语","sortDate":"2027-04-14","nextDates":"2027-04-14 ~ 2027-04-18","nextDatesNote":"2,500+ 场次","nextVenue":"加拿大 多伦多","cfpDeadline":"2026-07-24","regStatusLabel":"常规投稿已截稿，可关注研究生在研圆桌与参会注册","isOpenAction":false,"nextThemeOrig":"Transcending Borders and Boundaries in Education Research: Toward a Beloved Global Community","nextThemeZh":"超越教育研究的边界与疆域：迈向挚爱的全球共同体","keynotes":["Jerome E. Morris (AERA 主席致辞)","AERA Distinguished Lecture","Wallace Foundation Distinguished Lecture"],"officialUrl":"https://www.aera.net/Events-Meetings/Annual-Meeting/2027-Annual-Meeting","searchQuery":"\"AERA 2027\" annual meeting program distinguished lecture","pastEditions":[{"year":"2026","edition":"2026 年会","location":"美国 洛杉矶","themeOrig":"Unforgetting Histories and Imagining Futures","themeZh":"铭记历史与想象未来","programUrl":"https://www.aera.net/Events-Meetings/Annual-Meeting/2026-Annual-Meeting-Presidential-Program-Theme","programLabel":"AERA 2026 主席项目专页","sessions":[{"type":"主席项目与分部","speaker":"Maisha Winn (AERA 主席) & Division A–L","titleOrig":"Presidential Address: Historical Signals in Education Research · International Studies SIG · Division L Policy & Politics","titleZh":"主席致辞：教育研究中的历史信号 · 国际研究 SIG · L 部教育政策与政治等 2,500+ 场学术报告"}]},{"year":"2025","edition":"2025 年会","location":"美国 丹佛","themeOrig":"Research, Remedy, and Repair: Toward Just Education Renewal","themeZh":"研究、补救与修复：迈向公正的教育革新","programUrl":"https://www.aera.net/Events-Meetings/AERA-2025-Annual-Meeting/Program-Information","programLabel":"AERA 2025 官方议程页","sessions":[{"type":"年度冠名讲座","speaker":"James A. Banks (华盛顿大学) 等","titleOrig":"2025 Brown Lecture in Education Research · Wallace Foundation Distinguished Lecture · Graduate Student Research-in-Progress Roundtable","titleZh":"2025 布朗教育研究讲座（多元文化教育泰斗 James A. Banks）· 华莱士基金会讲座 · 研究生在研课题圆桌"}]},{"year":"2024","edition":"2024 年会","location":"美国 费城","themeOrig":"Dismantling Racial Injustice and Constructing Educational Possibilities","themeZh":"消解种族不公，建构教育可能","programUrl":"https://www.aera.net/Events-Meetings/Past-Events-Meetings","programLabel":"AERA 历届年会档案","sessions":[{"type":"全会主旨","speaker":"AERA 2024 主席团","titleOrig":"Opening Plenary, Presidential Address & Social Justice in Education Award Lecture","titleZh":"开幕全会、主席致辞与教育社会正义奖专题讲座"}]}]},{"id":"cghe","discipline":"higher_ed","disciplineLabel":"高等教育","acronym":"Oxford CGHE 2027","name":"牛津大学教育系 · 全球高等教育中心年会 (Centre for Global Higher Education)","orgType":"university","orgLabel":"顶尖高校","region":"UK","regionLabel":"英国","language":"英语","sortDate":"2027-04-22","nextDates":"2027-04-22 ~ 2027-04-23","nextDatesNote":"线下 + 线上混合","nextVenue":"英国 牛津大学教育系","cfpDeadline":"","regStatusLabel":"2026 年 12 月初公布议程并开放参会注册（支持线上旁听）","isOpenAction":true,"nextThemeOrig":"Universities in an Algorithmic Age – Data, AI and the Future of Higher Education","nextThemeZh":"算法时代的大学：数据、人工智能与高等教育的未来","keynotes":["牛津大学教育系 CGHE 核心教授群","全球高等教育比较研究领军学者"],"officialUrl":"https://www.researchcghe.org/events/cghe-12th-annual-conference-2027-universities-in-an-algorithmic-age-data-ai-and-the-future-of-higher-education/","searchQuery":"\"CGHE\" Oxford \"annual conference 2027\" registration programme","pastEditions":[{"year":"2026","edition":"第 11 届年会","location":"牛津大学教育系 / 线上","themeOrig":"Navigating the Equity Crisis in Global Higher Education","themeZh":"应对全球高等教育的公平危机","programUrl":"https://www.researchcghe.org/events/cghe-2026-navigating-the-equity-crisis-in-global-he/","programLabel":"CGHE 2026 完整分论坛目录","sessions":[{"type":"开幕全会","speaker":"Chris Millward (伯明翰大学), Peter Scott, Miriam Zukas, Golo Henseke; 主持: Ariane de Gayardon (特温特大学)","titleOrig":"Opening Plenary: Celebrating Claire Callender's Work on Student Attitudes Towards Debt and Equity","titleZh":"开幕全会：致敬 Claire Callender 关于学生债务态度与教育公平的开创性研究"},{"type":"主题流 1 · 财政","speaker":"Seminar Room A (5 场专题)","titleOrig":"Why it's hard to make the finances add up: Free tuition: Discourse vs realities · Global comparisons of student loan policies · Unequal graduate outcomes","titleZh":"为何高教财政难以收支平衡：免费大学的话语与现实 · 全球助学贷款政策比较 · 毕业生长期回报不平等"},{"type":"主题流 2 · 公平与质量","speaker":"Seminar Room D (5 场专题)","titleOrig":"Equity, quality and affordability: Measures of teaching quality · Financing HE in India · Equity in Latin America & Caribbean · Academic partnerships in Palestine","titleZh":"公平、质量与可负担性：教学质量测量 · 印度高教市场化与可负担性 · 拉美与加勒比高教公平 · 巴勒斯坦学术伙伴关系"},{"type":"主题流 3 · 流动","speaker":"Seminar Room E (5 场专题)","titleOrig":"Mobilities and inequalities: Post-Brexit international student mobilities · Scholarships in a fractured world · UK & Australian migration journeys","titleZh":"流动与不平等：脱欧后国际学生流动 · 分裂世界中的奖学金政治 · 英澳国际教育与移民路径"},{"type":"主题流 4 · 学术自由","speaker":"Seminar Room G (5 场专题)","titleOrig":"Universities, freedoms and geopolitics: Internationalisation beyond the western horizon · Whose academic freedom? · Global South HE cooperation","titleZh":"大学、学术自由与地缘政治：超越西方视域的高教国际化 · 谁的学术自由 · 全球南方知识生产合作"},{"type":"主题流 5 · 治理与民主","speaker":"Library Discussion Room (5 场专题)","titleOrig":"Governance, leadership and democracy: After the university? · Student participation in democratic decline · China-Africa educational collaboration","titleZh":"治理、领导力与民主：危机时代的高教治理转型 · 民主衰退中的学生参与 · 中非文化交流与教育合作"},{"type":"主题流 6 · 可持续性","speaker":"Seminar Room K (5 场专题)","titleOrig":"Sustainability and reparative futures: A pluriversal perspective on equity policies · Cross-national climate perspectives · Beyond sustainability toward plural futures","titleZh":"可持续性与修复性未来：多元宇宙视角的入学公平政策 · 高教气候行动跨国比较 · 服务学习与公共善"},{"type":"政策圆桌与闭幕","speaker":"Buti Manamela (南非高教部长), Jeff Sze (香港教育局), Simon Marginson (牛津/布里斯托), Paul Ashwin (兰卡斯特)","titleOrig":"Policy Roundtable on University Financing & Closing Plenary Book Launch (Global Higher Education in Times of Upheaval)","titleZh":"大学融资全球政策圆桌会 & 闭幕新书发布全会（《动荡时代的全球高等教育》）"}]},{"year":"2025","edition":"第 10 届年会","location":"牛津大学教育系 / 线上","themeOrig":"Global Rupture? Geopolitics, Policy Repair and the Reimagining of Higher Education","themeZh":"全球断裂？地缘政治、政策修复与高等教育重构","programUrl":"https://www.researchcghe.org/events/cghe-2025-conference-global-rupture-geopolitics-policy-repair-and-the-reimagining-of-higher-education/","programLabel":"CGHE 2025 议程与 70+ 讲者名单","sessions":[{"type":"开幕与闭幕全会","speaker":"Simon Marginson (牛津), Susan Robertson (曼彻斯特), Tristan McCowan (UCL IOE)","titleOrig":"Opening Plenary: Universities and the climate crisis · Closing Roundtable: Universities, geopolitics and repair","titleZh":"开幕全会：大学与气候危机 · 闭幕圆桌：大学、地缘政治与修复"},{"type":"16 场平行分论坛","speaker":"Ka Ho Mok (香港恒生大学), Xin Xu (牛津大学), Rachel Brooks (牛津大学), Jingran Yu (厦门大学), Peidong Yang (NTU)","titleOrig":"16 Parallel Panels: East Asian HE, Epistemic & Infrastructural Repair, International Student Mobility & EU Universities Initiative","titleZh":"16 场平行分论坛：东亚高等教育、知识与基础设施修复、国际学生流动与欧洲大学联盟计划"}]},{"year":"2024","edition":"第 9 届年会","location":"牛津大学教育系 / 线上","themeOrig":"The Future of Higher Education","themeZh":"高等教育的未来","programUrl":"https://www.researchcghe.org/events/cghe-annual-conference-2024-the-future-of-higher-education/","programLabel":"CGHE 2024 官方档案页","sessions":[{"type":"十年成果报告","speaker":"CGHE UKRI 研究团队","titleOrig":"Local and Global Public Good of Higher Education: 10-Nation Comparative Study (incl. England, China, Finland, France, South Korea)","titleZh":"高等教育的本土与全球公共善：英、中、芬、法、韩等十国比较研究报告"}]}]},{"id":"helsinki_tepe","acronym":"Helsinki TEPE 2027","name":"赫尔辛基大学 · 欧洲教师教育政策会议 (Teacher Education Policy in Europe)","orgType":"university","orgLabel":"顶尖高校","region":"Nordic","regionLabel":"北欧","language":"英语","sortDate":"2027-05-20","nextDates":"2027-05-20 ~ 2027-05-21","nextDatesNote":"CEA 教育评估中心筹办","nextVenue":"芬兰 赫尔辛基大学","cfpDeadline":"","regStatusLabel":"已列入赫尔辛基大学 2027 官方日程，关注 CEA 征稿更新","isOpenAction":true,"nextThemeOrig":"Teacher Education Policy in Europe (TEPE 2027)","nextThemeZh":"欧洲教师教育政策比较：师资培养、教育评估与学校协同发展","keynotes":["K. Wallinheimo, Raisa Carpelan, L. Heikonen, L. A. Lindström (赫尔辛基大学组委会)"],"officialUrl":"https://researchportal.helsinki.fi/en/organisations/centre-for-educational-assessment-cea/","searchQuery":"\"TEPE 2027\" \"University of Helsinki\" Teacher Education Policy in Europe","pastEditions":[{"year":"2026","edition":"TEPE / CEA 2026 关联报告","location":"赫尔辛基大学 CEA","themeOrig":"Teacher Education Policy & School Improvement in Europe","themeZh":"欧洲教师教育政策与学校改进机制","programUrl":"https://researchportal.helsinki.fi/en/organisations/centre-for-educational-assessment-cea/","programLabel":"赫尔辛基大学 CEA 研究门户","sessions":[{"type":"跨国比较专题","speaker":"Raisa Carpelan, A. Jantunen, L. Heikonen, L. Tikkanen (赫尔辛基大学)","titleOrig":"Towards Inclusive Education? How Research is Used to Stir Inclusive School Improvement – Finland, Italy and Switzerland","titleZh":"迈向全纳教育？芬兰、意大利与瑞士利用研究推动全纳学校改进的经验比较"}]},{"year":"2025","edition":"TEPE / CEA 2025 关联报告","location":"赫尔辛基大学 CEA","themeOrig":"Navigating Teacher Shortages and Quality in European Education","themeZh":"应对欧洲师资短缺与教育质量挑战","programUrl":"https://researchportal.helsinki.fi/en/organisations/centre-for-educational-assessment-cea/","programLabel":"赫尔辛基大学 CEA 研究门户","sessions":[{"type":"政策比较报告","speaker":"赫尔辛基大学 CEA 团队","titleOrig":"Autonomy and Ambiguity: Unpacking School Improvement Mechanisms in Estonia and Finland","titleZh":"自主性与模糊性：剖析爱沙尼亚与芬兰的学校改进机制"}]}]},{"id":"baice","discipline":"comparative","disciplineLabel":"比较与国际教育","acronym":"BAICE","name":"英国国际与比较教育学会 (British Association for International and Comparative Education)","orgType":"society","orgLabel":"学术团体","region":"UK","regionLabel":"英国","language":"英语","sortDate":"2027-06-15","nextDates":"2027 年聚焦年度青年学者 (ECR) 会议","nextDatesNote":"双年会下届 2028","nextVenue":"英国 / 线上混合","cfpDeadline":"","regStatusLabel":"2026 刚办完双年会，2027 关注 ECR 青年会议与 Compare 奖学金","isOpenAction":false,"nextThemeOrig":"BAICE 2026–2027 Presidential Focus: Education, Conflict, Peace & Social Justice","nextThemeZh":"2026–2027 主席任期核心议题：教育、冲突、和平与社会正义","keynotes":["Tejendra Pherali (UCL IOE 教授, 2026–2027 主席)","Compare 期刊编委会专家"],"officialUrl":"https://baice.ac.uk/","searchQuery":"\"BAICE\" conference 2027 \"Early Career\" comparative education","pastEditions":[{"year":"2026","edition":"2026 双年会","location":"英国 格拉斯哥大学","themeOrig":"Constructive Encounters: Divergent Voices, Dialogues and Innovations in CIE","themeZh":"建设性相遇：比较与国际教育中的多元声音、对话与创新","programUrl":"https://baice.ac.uk/conferences/baice-conference-2026/keynote/","programLabel":"BAICE 2026 主旨报告与摘要专页","sessions":[{"type":"开幕主旨对谈","speaker":"Yusuf Sayed (剑桥大学), Nozomi Sakata (广岛大学 CICE), Joanna Härmä (独立学者); 主持: Dennis Francis (格拉斯哥大学)","titleOrig":"Opening Keynote: Border Crossing in Comparative & International Education","titleZh":"开幕主旨：比较与国际教育中的跨界（跨学科、跨认识论与跨国援助实践）","abstractOrig":"Examines what it means to cross disciplinary, epistemic, institutional, and geographic borders in CIE, including negotiating donor logics and scholarly integrity.","abstractZh":"探讨比较教育学者如何在学院、国际组织、捐助机构与田野实践之间跨越学科、认识论与国界，并在国际教育援助中保持学术独立性。"},{"type":"主席致辞","speaker":"Simon McGrath (格拉斯哥大学, BAICE 2025–2026 主席)","titleOrig":"Presidential Address: Three Lost Words of International and Comparative Education: Work, Development and Skills","titleZh":"主席致辞：国际与比较教育中失落的三个词——劳动、发展与技能","abstractOrig":"Inspired by Robert Macfarlane, argues that CIE risks losing key analytical vocabulary—work, development, and skills—and outlines insights from political economy and social sciences.","abstractZh":"借用诗人 Robert Macfarlane 的视角，指出比较与国际教育正面临丧失“劳动、发展与技能”三大核心词汇的风险，呼吁重连政治经济学与职业技能发展研究。"},{"type":"闭幕主旨对谈","speaker":"Liz Jackson (香港大学), Moira Faul (日内瓦 NORRAG); 主持: Leon Tikly (布里斯托大学)","titleOrig":"Closing Keynote: Reflecting on Academic Freedom in Comparative & International Education","titleZh":"闭幕主旨：反思比较与国际教育中的学术自由","abstractOrig":"Approaches academic freedom not as a fixed universal principle, but as a contested, context-dependent concept shaped by cultural, political, and institutional structures.","abstractZh":"不将学术自由视为单一普世原则，而是置于不同文化、政治与法律制度结构中，剖析跨国研究与学会治理中的学术自由边界。"},{"type":"专题论文","speaker":"格拉斯哥大学 / 参会学者","titleOrig":"Area Studies in Chinese Universities (2011-2025): Borders, Silent Borrowing, and Chinese Epistemology · Knowledge, Partnerships, and Learning Under Scholasticide","titleZh":"中国高校区域国别研究（2011-2025）：边界、隐性借鉴与中国认识论 · 战争毁学（Scholasticide）背景下的知识伙伴关系"}]},{"year":"2025","edition":"第 4 届 ECR 青年学者会","location":"线上混合会议","themeOrig":"Knowledge, Power, and Possibility: Rethinking Education in the Memory of Dr. Arif Naveed","themeZh":"知识、权力与可能性：纪念 Arif Naveed 博士的教育再思考","programUrl":"https://baice.ac.uk/baice-4th-annual-early-career-conference-2025-call-for-participation/","programLabel":"BAICE ECR 2025 专页","sessions":[{"type":"青年学者主旨","speaker":"BAICE Early Career Network","titleOrig":"Inequality, Education Mobility, and Social Justice in the Global South","titleZh":"全球南方视角下的教育不平等、教育流动与社会正义"}]},{"year":"2024","edition":"2024 双年会","location":"英国 萨塞克斯大学","themeOrig":"Transgression and Transformation: (Re)bordering Education in Times of Conflict & Crises","themeZh":"越界与转型：冲突与危机时代的教育边界重构","programUrl":"https://baice.ac.uk/conferences/baice-conference-2024/","programLabel":"BAICE 2024 官网专页","sessions":[{"type":"大会创新赛道","speaker":"BAICE 2024 委员会","titleOrig":"Borderless Sub-theme · Conflict, Displacement, Climate Justice & Decolonising CIE","titleZh":"首创“无边界”专题赛道：冲突、流离失所、气候正义与比较教育去殖民化"}]}]},{"id":"hgse_tc","acronym":"HGSE & TC","name":"哈佛 HGSE 与哥大 TC 年度专题会议矩阵","orgType":"university","orgLabel":"顶尖高校","region":"US","regionLabel":"美国 / 北美","language":"英语","sortDate":"2027-02-20","nextDates":"2027 年冬 / 春季多场次","nextDatesNote":"SRS / CES / Winter Roundtable","nextVenue":"剑桥镇 (哈佛) / 纽约 (哥大)","cfpDeadline":"","regStatusLabel":"持续更新，关注学院官方日历与国际比较教育项目","isOpenAction":true,"nextThemeOrig":"HGSE Student Research Symposium / China Education Symposium & TC Winter Roundtable","nextThemeZh":"哈佛学生研究论坛 / 中国教育研讨会 & 哥大教育学院冬季圆桌会议","keynotes":["哈佛 HGSE 与哥大 TC 国际比较教育教席教授及一线政策专家"],"officialUrl":"https://osa.gse.harvard.edu/osa-sponsored-conferences","searchQuery":"\"Harvard Graduate School of Education\" \"Student Research Symposium\" OR \"China Education Symposium\" 2027","pastEditions":[{"year":"2026","edition":"2026 春季矩阵","location":"剑桥镇 / 纽约","themeOrig":"Collective Action & Global Education Transitions","themeZh":"集体行动与全球教育转型（含哥大 TC 第 39 届 Winter Roundtable）","programUrl":"https://www.tc.columbia.edu/events/info/the-39th-annual-winter-roundtable-conference-collective-action-liberatory-practices-in-psychology-and-education-11328752","programLabel":"哥大 TC Winter Roundtable 专页","sessions":[{"type":"哥大 TC 旗舰圆桌","speaker":"Teachers College, Columbia University","titleOrig":"39th Annual Winter Roundtable: Collective Action & Liberatory Practices in Psychology and Education","titleZh":"第 39 届冬季圆桌会议：心理学与教育中的集体行动与解放性实践"},{"type":"哥大比较教育专场","speaker":"International & Comparative Education Program (TC)","titleOrig":"Thinking about presenting at CIES? Pre-conference Workshop & Paper Clinics","titleZh":"CIES 投稿与报告打磨专题工作坊"}]},{"year":"2025","edition":"2025 春季矩阵","location":"剑桥镇 / 纽约","themeOrig":"AI, Equity & Comparative Perspectives in Education","themeZh":"人工智能、教育公平与比较教育视角","programUrl":"https://osa.gse.harvard.edu/osa-sponsored-conferences","programLabel":"哈佛 HGSE 会议矩阵官网","sessions":[{"type":"哈佛四大品牌会","speaker":"HGSE Office of Student Affairs","titleOrig":"Student Research Symposium (SRS) · China Education Symposium (CES) · Alumni of Color Conference (AOCC) · Latin America Education Forum (LAEF)","titleZh":"哈佛学生研究论坛 · 中国教育研讨会 · 有色人种校友大会 · 拉丁美洲教育论坛"}]}]},{"id":"wera","discipline":"general","disciplineLabel":"教育综合","acronym":"WERA 2027","name":"世界教育研究协会世界大会 (WERA World Congress)","orgType":"society","orgLabel":"学术团体","region":"Global","regionLabel":"全球多边","language":"英语 / 西语 / 巴斯克语","sortDate":"2027-06-22","nextDates":"2027-06-22 ~ 2027-06-24","nextDatesNote":"全球教育研究协会最高联合大会","nextVenue":"西班牙 毕尔巴鄂 · 德乌斯托大学 (Univ. of Deusto)","cfpDeadline":"2026-11-15","regStatusLabel":"2027 投稿于 2026-11-15 截止；可关注 IRN 国际研究网络及 2027 年参会注册","isOpenAction":false,"nextThemeOrig":"WERA World Congress 2027 (Bilbao)","nextThemeZh":"2027 世界教育研究协会（WERA）世界大会","keynotes":["WERA 全球 30+ 成员学会理事与国际研究网络 (IRN) 主席团"],"officialUrl":"https://weraonline.org/event/wera-world-congress-2027/","searchQuery":"\"WERA World Congress 2027\" Bilbao Deusto program","pastEditions":[{"year":"2026","edition":"WERA-TERA 2026 Focal Meeting","location":"中国台湾","themeOrig":"Bridging Cultures, Co-Creating Futures in Education","themeZh":"跨越文化桥梁：共创教育未来","programUrl":"https://weraonline.org/wera-focal-meeting-2026-taiwan/","programLabel":"WERA-TERA 2026 官方议程页面","sessions":[{"type":"国际研究网络 (IRN)","speaker":"WERA International Research Networks","titleOrig":"WERA-TERA 2026 Joint Focal Meeting Symposia & IRN Papers","titleZh":"WERA-TERA 联合专题研讨会与国际研究网络（IRN）论文专场"}]},{"year":"2025","edition":"WERA Focal Meeting & 42nd ANPEd","location":"巴西 若昂佩索阿 (UFPB)","themeOrig":"Neoconservatism in the world and education in the face of socio-political-environmental violence","themeZh":"世界新保守主义与面对社会-政治-环境暴力的教育","programUrl":"https://weraonline.org/annual-focal-meetings/","programLabel":"WERA 2025 焦点会议归档","sessions":[{"type":"联合专题","speaker":"ANPEd & WERA Program Committee","titleOrig":"Global Trends, Socio-Political-Environmental Violence & Educational Resistance","titleZh":"全球趋势、社会政治环境暴力与教育抗争专题论坛"}]}]},{"id":"isls","discipline":"learning_ai","disciplineLabel":"学习科学","acronym":"ISLS 2027","name":"国际学习科学学会年会 (ISLS Annual Meeting: ICLS + CSCL)","orgType":"society","orgLabel":"学术团体","region":"Global","regionLabel":"全球多边","language":"英语","sortDate":"2027-06-12","nextDates":"2027-06-12 ~ 2027-06-16","nextDatesNote":"含 ICLS 与 CSCL 双会议议程","nextVenue":"印度 孟买 · 印度理工学院孟买分校 (IIT Bombay)","cfpDeadline":"","regStatusLabel":"2027 孟买年会官网已上线（含 ICLS 2027 与 CSCL 2027 分会场）","isOpenAction":true,"nextThemeOrig":"Act Local, Think Global: Contextualizing Design, Learning, and Technologies","nextThemeZh":"立足本土，放眼全球：情境化的设计、学习与技术","keynotes":["Centre for Educational Technology, IIT Bombay 主办团队"],"officialUrl":"https://2027.isls.org/","searchQuery":"\"ISLS 2027\" Mumbai IIT Bombay call for proposals","pastEditions":[{"year":"2026","edition":"6th ISLS Annual Meeting 2026","location":"美国 尔湾 (UC Irvine)","themeOrig":"Partnering with Purpose","themeZh":"以使命为纽带的协同合作","programUrl":"https://repository.isls.org/","programLabel":"ISLS Repository 官方完整论文集库 (ICLS/CSCL)","sessions":[{"type":"大会主议程","speaker":"ISLS 2026 Program Chairs (UC Irvine)","titleOrig":"ICLS 2026 & CSCL 2026 General Proceedings Volume","titleZh":"2026 国际学习科学大会 (ICLS) 与计算机支持协作学习 (CSCL) 完整论文集"}]},{"year":"2025","edition":"5th ISLS Annual Meeting 2025","location":"芬兰 赫尔辛基","themeOrig":"Educating for world-making: Envisioning and enacting sustainable solutions to global crises","themeZh":"为造就世界而教育：构想并践行应对全球危机的可持续方案","programUrl":"https://www.isls.org/event/isls-annual-meeting-2025/","programLabel":"ISLS 2025 赫尔辛基官方归档","sessions":[{"type":"学会论文库","speaker":"ISLS Publications Committee","titleOrig":"Full ICLS, CSCL & Joint Workshop Proceedings (Open Access)","titleZh":"学习科学、CSCL 与联合工作坊完整开放获取论文集"}]},{"year":"2024","edition":"4th ISLS Annual Meeting 2024","location":"美国 布法罗 (Buffalo, NY)","themeOrig":"Learning as a cornerstone of healing, resilience, and community","themeZh":"作为疗愈、韧性与共同体基石的学习","programUrl":"https://www.isls.org/annual-meeting/","programLabel":"ISLS 2024 亮点与论文集归档","sessions":[{"type":"学会论文库","speaker":"ISLS 2024 Program Committee","titleOrig":"Learning Sciences, CSCL & Pre-Conference Doctoral Consortium Proceedings","titleZh":"2024 学习科学、CSCL 及博士生论坛完整论文集"}]}]},{"id":"ncme","discipline":"measurement","disciplineLabel":"教育测量与评估","acronym":"NCME 2027","name":"美国国家教育测量委员会年会 (National Council on Measurement in Education)","orgType":"society","orgLabel":"学术团体","region":"US","regionLabel":"美国 / 北美","language":"英语","sortDate":"2027-04-14","nextDates":"2027-04-14 ~ 2027-04-17","nextDatesNote":"线上分会: 2027-06-02~03 · 12 月开放注册","nextVenue":"加拿大 多伦多 (与 AERA 同期同城)","cfpDeadline":"","regStatusLabel":"2027 年 12 月通过 AERA 统一系统开放注册（早鸟会员 $415 / 学生 $150）","isOpenAction":true,"nextThemeOrig":"Moving Educational Measurement Forward in Dynamically Changing Technological and Societal Contexts","nextThemeZh":"在动态变化的技术与社会语境中推动教育测量向前发展","keynotes":["NCME 心理测量、AI 测评与教育评估主席团"],"officialUrl":"https://ncme.org/events/annual-meeting/","searchQuery":"\"NCME 2027\" Toronto annual meeting program","pastEditions":[{"year":"2026","edition":"NCME 2026 Annual Meeting","location":"美国 洛杉矶 (Los Angeles, CA)","themeOrig":"Moving Measurement Forward","themeZh":"推动教育测量向前发展","programUrl":"https://ncme.org/wp-content/uploads/2026/04/2026-NCME-Annual-Meeting-Program.pdf","programLabel":"NCME 2026 完整会议日程 PDF","sessions":[{"type":"完整议程 PDF","speaker":"NCME 2026 Program Committee","titleOrig":"2026 NCME Annual Meeting Full Program & Psychometric Sessions","titleZh":"2026 NCME 洛杉矶年会完整会议手册与心理测量专场目录"}]},{"year":"2025","edition":"NCME 2025 Annual Meeting","location":"美国 丹佛 (Denver, CO)","themeOrig":"Educational Measurement: In Service of Society","themeZh":"教育测量：服务于社会","programUrl":"https://ncme.org/document/ncme-2025-annual-meeting-program/","programLabel":"NCME 2025 完整会议议程","sessions":[{"type":"完整议程","speaker":"NCME 2025 Program Committee","titleOrig":"Score Reports, Validity, Fairness & AI Assessment Sessions","titleZh":"分数报告效度、教育公平与自动化测评专场完整目录"}]}]},{"id":"ashe","discipline":"higher_ed","disciplineLabel":"高等教育","acronym":"ASHE 2027","name":"美国高等教育研究协会年会 (Association for the Study of Higher Education)","orgType":"society","orgLabel":"学术团体","region":"US","regionLabel":"美国 / 北美","language":"英语","sortDate":"2027-01-26","nextDates":"2027-11-17 ~ 2027-11-20","nextDatesNote":"第 52 届年会 · 研究工作坊提案 2027-01-26 截止","nextVenue":"美国 阿尔伯克基 (Albuquerque, NM)","cfpDeadline":"2027-01-26","regStatusLabel":"2027 研究工作坊提案截止 2027-01-26；第 52 届大会 2027 年 11 月举行","isOpenAction":true,"nextThemeOrig":"52nd Annual ASHE Conference (Albuquerque)","nextThemeZh":"第 52 届 ASHE 高等教育研究年会","keynotes":["CAHEP / CIHE / CPPHE / CEP 理事会与主席团"],"officialUrl":"https://www.ashe.ws/future-conferences","searchQuery":"\"ASHE\" 2027 Albuquerque conference call for proposals","pastEditions":[{"year":"2026","edition":"51st Annual ASHE Conference","location":"波多黎各 圣胡安 (San Juan)","themeOrig":"51st Annual Conference (200+ Research & Scholarly Sessions, 11 Presidential Sessions)","themeZh":"第 51 届 ASHE 年会（200+ 场学术分论坛、11 场主席特邀专场）","programUrl":"https://www.ashe.ws/conference","programLabel":"ASHE 2026 圣胡安大会官方主页","sessions":[{"type":"主席演讲与专题","speaker":"Robin Zape-tah-hol-ah Minthorn (2026 ASHE President)","titleOrig":"ASHE Presidential Address · Barbara Townsend Lecture · Bobby Wright Dissertation Presentation · CIHE/CPPHE Forums","titleZh":"ASHE 主席主旨演讲、Barbara Townsend 讲座、国际高教 (CIHE) 与公共政策 (CPPHE) 论坛"}]}]},{"id":"srhe","discipline":"higher_ed","disciplineLabel":"高等教育","acronym":"SRHE 2026/27","name":"英国高等教育研究学会国际年会 (Society for Research into Higher Education)","orgType":"society","orgLabel":"学术团体","region":"UK","regionLabel":"英国","language":"英语","sortDate":"2026-12-01","nextDates":"2026-12-01 ~ 2026-12-03","nextDatesNote":"2026 年底召开，包含 10 大高等教育研究域","nextVenue":"英国 诺丁汉 (Nottingham)","cfpDeadline":"","regStatusLabel":"2026 诺丁汉大会 12 月 1–3 日举行，官方日程与主旨报告已公布","isOpenAction":true,"nextThemeOrig":"Future Ready Higher Education","nextThemeZh":"面向未来的高等教育（Future Ready Higher Education）","keynotes":["Neil Selwyn (莫纳什大学)","Siân Bayne (爱丁堡大学)","Maia Chankseliani (牛津大学)","Jenna Mittelmeier (曼彻斯特大学)","Rajani Naidoo (埃克塞特大学)"],"officialUrl":"https://srhe.ac.uk/international-conference-2026/","searchQuery":"\"SRHE\" International Conference 2026 2027","pastEditions":[{"year":"2026","edition":"SRHE International Conference 2026","location":"英国 诺丁汉","themeOrig":"Future Ready Higher Education","themeZh":"面向未来的高等教育","programUrl":"https://srhe.ac.uk/international-conference-2026/","programLabel":"SRHE 2026 主旨摘要与完整会议页","sessions":[{"type":"主旨报告","speaker":"Neil Selwyn (莫纳什大学)","titleOrig":"Future-ready higher education: some things we need to talk about","titleZh":"面向未来的高等教育：我们需要探讨的若干真问题","abstractOrig":"Embracing the unknowability of the future, why we need to think about futures (plural), and anticipating (un)desirable futures to disturb the present.","abstractZh":"探讨未来的不可知性、为何需要复数视角的“多元未来”，以及如何通过预判理想与非理想图景来反思当下高校的数字技术、智能手机禁令与教师数字劳动。"},{"type":"主旨报告","speaker":"Siân Bayne (爱丁堡大学)","titleOrig":"Higher education utopia","titleZh":"高等教育的乌托邦构想","abstractOrig":"Developing alternative ways of imagining, advocating for and building desirable futures based in the values, interests and core purposes of higher education itself.","abstractZh":"基于乌托邦学术研究，主张超越技术与资本驱动的必然论，立足高等教育自身核心价值主动构建理想大学未来。"},{"type":"特邀讨论会","speaker":"Maia Chankseliani (牛津大学) · Jenna Mittelmeier (曼彻斯特大学)","titleOrig":"Rethinking Higher Education Across Borders: International Student Mobility & The Impossibility of Global Universities in a Bordered World","titleZh":"跨国高等教育再思考：国际学生流动与“有界世界”中全球大学的困境","abstractOrig":"Examines visa regimes, epistemic gatekeeping, returnee formation, and how virtual mobility and AI reshape cross-border encounters.","abstractZh":"结合签证限制与返乡者研究，剖析地缘政治边界如何成为知识准入条件，并探讨虚拟流动与 AI 对跨国求学体验的重塑。"},{"type":"主旨报告","speaker":"Rajani Naidoo (埃克塞特大学)","titleOrig":"Universities in the Age of AI: Reclaiming Humanity and Redefining Human–AI Boundaries","titleZh":"AI 时代的大学：重申人性并重新划定人机边界","abstractOrig":"Examines technological power concentration, intellectual autonomy, democratic engagement, and collective reasoning in universities.","abstractZh":"剖析技术权力集中对学术自主与民主参与的冲击，探讨大学如何在算法模拟认知的时代捍卫人类批判性判断与公共利益。"}]},{"year":"2025","edition":"SRHE International Conference 2025","location":"线上 + 诺丁汉","themeOrig":"Compassion, collegiality and communities in higher education: challenging the discourse","themeZh":"高等教育中的同理、同侪共治与共同体：挑战主流话语","programUrl":"https://srhe.ac.uk/international-conference-2025/","programLabel":"SRHE 2025 10 大研究域与报告列表","sessions":[{"type":"10 大研究域","speaker":"Heidi Mirza · Karen Gravett et al.","titleOrig":"AP · DU · EE · HEP · ICP · LTA · MLGQ · PGSP · SAE · TPV Domains","titleZh":"涵盖学术实践、数字大学、高教政策、国际视角、教与学评估、治理领导力、博士生培养等 10 大专题域完整论文"}]}]},{"id":"ische","discipline":"history_uni","disciplineLabel":"教育史","acronym":"ISCHE 48","name":"国际教育史常设大会 (International Standing Conference for the History of Education)","orgType":"society","orgLabel":"学术团体","region":"Europe","regionLabel":"泛欧多边","language":"英语 / 法语 / 西语 / 德语","sortDate":"2027-09-08","nextDates":"2027-09-08 ~ 2027-09-11","nextDatesNote":"线上分会: 2027-09-13 ~ 09-14","nextVenue":"葡萄牙 布拉加 (Braga)","cfpDeadline":"","regStatusLabel":"ISCHE 48 主题与会期已正式公布（线下+线上混合制）","isOpenAction":true,"nextThemeOrig":"Back to School. Revisiting the School As Object of Historical Inquiry","nextThemeZh":"重返学校：作为历史研究对象的“学校”再审视","keynotes":["ISCHE 常设工作组 (Standing Working Groups) & 青年学者论坛"],"officialUrl":"https://ische.org/events/ische-48/","searchQuery":"\"ISCHE 48\" Braga \"Back to School\"","pastEditions":[{"year":"2026","edition":"ISCHE 47","location":"希腊 雅典 (雅典大学)","themeOrig":"Broadening Sources & Methodologies: Spatial, Visual, Material, Affective & Transnational Turns","themeZh":"拓展史料与方法论：教育史中的空间、视觉、物质、情感与跨国转向","programUrl":"https://ische.org/news/ische-47-call-for-proposals/","programLabel":"ISCHE 47 雅典大会主题与工作组","sessions":[{"type":"常设工作组","speaker":"ISCHE Standing Working Groups","titleOrig":"Material Culture of Schooling, Collective Memory & Digital Historiography","titleZh":"学校物质文化、集体记忆与数字教育史料专题工作组"}]},{"year":"2025","edition":"ISCHE 46","location":"法国 里尔 (Lille)","themeOrig":"ISCHE 46 Lille Annual Conference","themeZh":"第 46 届国际教育史常设大会（里尔）","programUrl":"https://ische.org/","programLabel":"ISCHE 官网历届会议归档","sessions":[{"type":"年会归档","speaker":"ISCHE 2025 Organizing Committee","titleOrig":"History of Education Panels & Early Career Paper Award Sessions","titleZh":"教育史跨国专题分论坛与青年学者获奖论文专场"}]}]},{"id":"inter_aref","discipline":"general","disciplineLabel":"教育与教学法","acronym":"Inter-AREF 2027","name":"法语教育科学大会 (Colloque Inter-AREF / AECSE)","orgType":"society","orgLabel":"学术团体","region":"FR_ES","regionLabel":"法语 / 西语区","language":"法语","sortDate":"2026-11-30","nextDates":"2027-03-30 ~ 2027-04-01","nextDatesNote":"投稿截止: 2026-11-30","nextVenue":"法国 塞尔吉-巴黎大学 (CY Cergy Paris)","cfpDeadline":"2026-11-30","regStatusLabel":"投稿将于 2026 年 11 月 30 日截止（ÉMA 实验室与 AECSE 联合主办）","isOpenAction":true,"nextThemeOrig":"PéDiPol — Pédagogie, Didactique, Politique","nextThemeZh":"PéDiPol — 教育学、学科教学法与教育政治","keynotes":["Sonia Castagnet-Caignec · Gilles Monceau (CY Cergy Paris / AECSE)"],"officialUrl":"https://ema.cyu.fr/fil-dactualites/aac-colloque-inter-aref-2027","searchQuery":"\"Inter-AREF 2027\" PéDiPol AECSE Cergy","pastEditions":[{"year":"2027","edition":"三大征稿轴线 (3 Axes)","location":"法国 塞尔吉","themeOrig":"Pédagogie et didactique · Didactique et politique · Pédagogie et politique","themeZh":"轴线一：教育学与教学法 · 轴线二：教学法与政治 · 轴线三：教育学与政治","programUrl":"https://ema.cyu.fr/fil-dactualites/aac-colloque-inter-aref-2027","programLabel":"查看完整法语征稿启事与 PDF","sessions":[{"type":"三大核心议题","speaker":"Laboratoire ÉMA & AECSE","titleOrig":"Crise climatique, gouvernance néolibérale, IA et transmission des savoirs scientifiques","titleZh":"气候危机、新自由主义治理、人工智能与科学知识传递中的教育学与政治张力"}]}]}];
+
+    let CONFERENCES = JSON.parse(JSON.stringify(BASE_CONFERENCES));
+
+    const state = {
+      viewMode: 'table', // 'table' | 'timeline'
+      discipline: 'all',
+      orgType: 'all',
+      region: 'all',
+      loadedShards: {},
+      drawerSessionQuery: '',
+      status: 'all',
+      search: '',
+      selectedId: null,
+      langMode: 'bilingual', // 'bilingual' | 'zh'
+      expandedYears: {},
+      expandedAbstracts: {},
+      savedIds: [],
+      feedUrl: '',
+      autoFetchOnLoad: false,
+      lastRemoteSync: ''
+    };
+
+    try {
+      const stored = localStorage.getItem('comp_ed_saved_ids');
+      if (stored) state.savedIds = JSON.parse(stored);
+      const syncCfg = localStorage.getItem('comp_ed_sync_cfg');
+      if (syncCfg) {
+        const parsed = JSON.parse(syncCfg);
+        state.feedUrl = parsed.feedUrl || '';
+        state.autoFetchOnLoad = Boolean(parsed.autoFetchOnLoad);
+        state.lastRemoteSync = parsed.lastRemoteSync || '';
+      }
+      const cachedRemote = localStorage.getItem('comp_ed_remote_records');
+      if (cachedRemote) {
+        mergeRemoteRecords(JSON.parse(cachedRemote), false);
+      }
+    } catch (e) {}
+
+    function saveToStorage() {
+      try {
+        localStorage.setItem('comp_ed_saved_ids', JSON.stringify(state.savedIds));
+      } catch (e) {}
+    }
+
+    function saveSyncConfig() {
+      try {
+        localStorage.setItem('comp_ed_sync_cfg', JSON.stringify({
+          feedUrl: state.feedUrl,
+          autoFetchOnLoad: state.autoFetchOnLoad,
+          lastRemoteSync: state.lastRemoteSync
+        }));
+      } catch (e) {}
+    }
+
+    function mergeRemoteRecords(records, persist = true) {
+      if (!Array.isArray(records)) return 0;
+      let updatedCount = 0;
+      records.forEach(rec => {
+        if (!rec || !rec.id) return;
+        const idx = CONFERENCES.findIndex(c => c.id === rec.id);
+        if (idx >= 0) {
+          CONFERENCES[idx] = { ...CONFERENCES[idx], ...rec };
+        } else {
+          CONFERENCES.push(rec);
+        }
+        updatedCount += 1;
+      });
+      if (persist && updatedCount > 0) {
+        try {
+          localStorage.setItem('comp_ed_remote_records', JSON.stringify(records));
+        } catch (e) {}
+      }
+      return updatedCount;
+    }
+
+    // Standard hook for Android Native WebView / Capacitor HTTP plugin or remote JSON feed
+    window.applyRemoteUpdates = function(records) {
+      const count = mergeRemoteRecords(records, true);
+      state.lastRemoteSync = new Date().toLocaleString('zh-CN');
+      saveSyncConfig();
+      updateSyncStatusLabel(`已自动抓取并合并 ${count} 条最新更新 (${state.lastRemoteSync})`);
+      renderAll();
+      showToast(`自动抓取完成，已更新 ${count} 条会议数据`);
+      return count;
+    };
+
+    window.fetchRemoteFeed = async function(urlOverride) {
+      const targetUrl = (urlOverride || state.feedUrl || '').trim();
+      if (!targetUrl) {
+        showToast('请先在“自动抓取源”中填写远程 JSON 数据源地址');
+        return false;
+      }
+      if (!targetUrl.startsWith('https://')) {
+        showToast('出于安全限制，数据源必须使用 https:// 协议');
+        return false;
+      }
+      updateSyncStatusLabel('正在自动抓取远程数据源...');
+      try {
+        const res = await fetch(targetUrl, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        const records = Array.isArray(data) ? data : (data.conferences || []);
+        window.applyRemoteUpdates(records);
+        return true;
+      } catch (err) {
+        updateSyncStatusLabel(`自动抓取未连接 (${err.message})，当前展示本地核验库`);
+        showToast('远程数据源暂不可达，已保留本地完整数据库');
+        return false;
+      }
+    };
+
+    function updateSyncStatusLabel(text) {
+      const el = document.getElementById('auto-sync-status');
+      if (el) el.textContent = text;
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.add('hidden'), 2600);
+    }
+
+    function getDaysDiff(dateStr) {
+      if (!dateStr) return null;
+      const now = new Date();
+      const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const parts = dateStr.split('-').map(Number);
+      const target = new Date(parts[0], parts[1] - 1, parts[2]);
+      return Math.ceil((target - today) / (1000 * 60 * 60 * 24));
+    }
+
+    function getLiveBadge(conf) {
+      if (conf.cfpDeadline) {
+        const diff = getDaysDiff(conf.cfpDeadline);
+        if (diff > 0 && diff <= 7) {
+          return { text: `即将截稿 · 剩 ${diff} 天`, cls: 'text-[#7C2D12] bg-[#FEF2F2] border-[#FECACA]' };
+        }
+        if (diff > 7) {
+          return { text: `开放中 · 剩 ${diff} 天`, cls: 'text-[#14532D] bg-[#F0FDF4] border-[#BBF7D0]' };
+        }
+        if (diff === 0) {
+          return { text: '今日截稿', cls: 'text-[#7C2D12] bg-[#FEF2F2] border-[#FECACA]' };
+        }
+        return { text: '投稿已截止', cls: 'text-[#4A5568] bg-[#FAF9F6] border-[#E2DFD7]' };
+      }
+      if (conf.isOpenAction) {
+        return { text: '注册 / 日程开放', cls: 'text-[#1B365D] bg-[#EFF6FF] border-[#BFDBFE]' };
+      }
+      return { text: '关注官网动态', cls: 'text-[#4A5568] bg-[#FAF9F6] border-[#E2DFD7]' };
+    }
+
+    function updateClockAndKPIs() {
+      const now = new Date();
+      const clockEl = document.getElementById('live-clock-label');
+      if (clockEl) {
+        const y = now.getFullYear();
+        const m = String(now.getMonth() + 1).padStart(2, '0');
+        const d = String(now.getDate()).padStart(2, '0');
+        const hh = String(now.getHours()).padStart(2, '0');
+        const mm = String(now.getMinutes()).padStart(2, '0');
+        clockEl.textContent = `SYNC: ${y}-${m}-${d} ${hh}:${mm}`;
+      }
+
+      document.getElementById('kpi-total').textContent = CONFERENCES.length;
+      const openCount = CONFERENCES.filter(c => {
+        if (c.cfpDeadline) return getDaysDiff(c.cfpDeadline) >= 0;
+        return c.isOpenAction;
+      }).length;
+      document.getElementById('kpi-open').textContent = openCount;
+      document.getElementById('kpi-saved').textContent = state.savedIds.length;
+
+      let nearest = null;
+      CONFERENCES.forEach(c => {
+        if (!c.cfpDeadline) return;
+        const d = getDaysDiff(c.cfpDeadline);
+        if (d >= 0 && (!nearest || d < nearest.days)) {
+          nearest = { days: d, name: c.acronym };
+        }
+      });
+      const nearEl = document.getElementById('kpi-nearest');
+      const nearNameEl = document.getElementById('kpi-nearest-name');
+      if (nearest) {
+        nearEl.textContent = `${nearest.days} 天`;
+        nearNameEl.textContent = `(${nearest.name})`;
+      } else {
+        nearEl.textContent = '--';
+        nearNameEl.textContent = '暂无近期截稿';
+      }
+    }
+
+    function getFilteredConferences() {
+      const q = state.search.trim().toLowerCase();
+      return CONFERENCES.filter(c => {
+        if (state.discipline !== 'all' && c.discipline !== state.discipline) return false;
+        if (state.orgType !== 'all' && c.orgType !== state.orgType) return false;
+        if (state.region !== 'all' && c.region !== state.region) return false;
+        if (state.status === 'open') {
+          const isCfpOpen = c.cfpDeadline ? getDaysDiff(c.cfpDeadline) >= 0 : c.isOpenAction;
+          if (!isCfpOpen) return false;
+        }
+        if (state.status === 'saved' && !state.savedIds.includes(c.id)) return false;
+
+        if (q) {
+          const haystack = [
+            c.acronym, c.name, c.nextVenue, c.nextThemeOrig, c.nextThemeZh,
+            (c.keynotes || []).join(' '),
+            ...(c.pastEditions || []).map(p => `${p.year} ${p.location} ${p.themeOrig} ${p.themeZh} ${(p.sessions || []).map(s => `${s.type} ${s.speaker} ${s.titleOrig} ${s.titleZh} ${s.abstractOrig || ''} ${s.abstractZh || ''}`).join(' ')}`)
+          ].join(' ').toLowerCase();
+          if (!haystack.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    function renderMainView() {
+      const container = document.getElementById('main-view-container');
+      const countEl = document.getElementById('result-count');
+      const items = getFilteredConferences();
+      countEl.textContent = `${items.length} INDEXED RECORDS`;
+
+      if (items.length === 0) {
+        container.innerHTML = `
+          <div class="bg-white hairline-all p-10 text-center text-sm text-[#4A5568]">
+            没有匹配当前筛选条件的会议记录，请尝试调整关键词或切换语区。
+          </div>
+        `;
+        return;
+      }
+
+      if (state.viewMode === 'table') {
+        const rowsHtml = items.map(c => {
+          const badge = getLiveBadge(c);
+          const saved = state.savedIds.includes(c.id);
+          const totalSessions = (c.pastEditions || []).reduce((sum, ed) => sum + (ed.sessions || []).length, 0);
+          return `
+            <tr data-conf-id="${c.id}" class="conf-row group cursor-pointer hover:bg-[#FAF9F6] transition border-b border-[#E2DFD7]">
+              <td class="py-3.5 pl-4 pr-3 align-top">
+                <div class="flex items-center gap-1.5 mb-1">
+                  <span class="px-1.5 py-0.5 text-[11px] font-mono-code ${c.orgType === 'university' ? 'bg-[#1B365D] text-white' : 'bg-[#FAF9F6] hairline-all text-[#1A1F2B]'}">${c.orgLabel}</span>
+                  <span class="text-[11px] font-mono-code text-[#4A5568]">${c.regionLabel}</span>
+                </div>
+                <div class="font-serif-academic text-base font-bold text-[#1A1F2B] group-hover:text-[#1B365D]">${c.acronym}</div>
+                <div class="text-xs text-[#4A5568] line-clamp-1">${c.name}</div>
+              </td>
+              <td class="py-3.5 px-3 align-top whitespace-nowrap">
+                <div class="font-mono-code text-xs font-medium text-[#1A1F2B]">${c.nextDates}</div>
+                <div class="text-xs text-[#4A5568] mt-0.5">${c.nextVenue}</div>
+                ${c.nextDatesNote ? `<div class="text-[11px] text-[#4A5568] mt-0.5">${c.nextDatesNote}</div>` : ''}
+              </td>
+              <td class="py-3.5 px-3 align-top">
+                <span class="inline-block px-2 py-0.5 text-[11px] font-mono-code border ${badge.cls}">${badge.text}</span>
+                ${c.cfpDeadline ? `<div class="text-[11px] font-mono-code text-[#4A5568] mt-1">DDL: ${c.cfpDeadline}</div>` : ''}
+              </td>
+              <td class="py-3.5 px-3 align-top max-w-xs">
+                <div class="text-xs text-[#1A1F2B] line-clamp-2">${(c.keynotes || []).slice(0, 3).join(' · ')}</div>
+              </td>
+              <td class="py-3.5 px-3 align-top whitespace-nowrap">
+                <div class="text-xs font-medium text-[#1B365D] group-hover:underline">近 ${(c.pastEditions || []).length} 届 · ${totalSessions} 项目录 →</div>
+                <div class="text-[11px] text-[#4A5568] mt-0.5">含发言人、单位与摘要</div>
+              </td>
+              <td class="py-3.5 pl-2 pr-4 align-top text-right">
+                <button type="button" data-bookmark-id="${c.id}" title="收藏" class="bookmark-btn p-1.5 hover:bg-slate-100 text-[#4A5568] cursor-pointer">
+                  <i data-lucide="bookmark" class="w-4 h-4 ${saved ? 'fill-amber-500 text-amber-500' : ''}"></i>
+                </button>
+              </td>
+            </tr>
+          `;
+        }).join('');
+
+        container.innerHTML = `
+          <div class="bg-white hairline-all overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b-2 border-[#1A1F2B] bg-[#FAF9F6]">
+                  <th class="py-3 pl-4 pr-3 text-[11px] font-mono-code uppercase tracking-wider text-[#4A5568]">会议 / 主办方</th>
+                  <th class="py-3 px-3 text-[11px] font-mono-code uppercase tracking-wider text-[#4A5568]">2027 会期与地点</th>
+                  <th class="py-3 px-3 text-[11px] font-mono-code uppercase tracking-wider text-[#4A5568]">实时截稿状态</th>
+                  <th class="py-3 px-3 text-[11px] font-mono-code uppercase tracking-wider text-[#4A5568]">顶尖主旨 / 核心学者</th>
+                  <th class="py-3 px-3 text-[11px] font-mono-code uppercase tracking-wider text-[#4A5568]">近三年报告目录</th>
+                  <th class="py-3 pl-2 pr-4 text-right text-[11px] font-mono-code uppercase tracking-wider text-[#4A5568]">收藏</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${rowsHtml}
+              </tbody>
+            </table>
+          </div>
+        `;
+      } else {
+        const sorted = [...items].sort((a, b) => (a.sortDate || '9999').localeCompare(b.sortDate || '9999'));
+        const timelineHtml = sorted.map(c => {
+          const badge = getLiveBadge(c);
+          const saved = state.savedIds.includes(c.id);
+          const totalSessions = (c.pastEditions || []).reduce((sum, ed) => sum + (ed.sessions || []).length, 0);
+          return `
+            <div data-conf-id="${c.id}" class="conf-row relative pl-8 pb-7 border-l border-[#CBD5E1] last:pb-0 cursor-pointer group">
+              <span class="absolute -left-[6px] top-1.5 w-3 h-3 rounded-full bg-[#1B365D] ring-4 ring-[#FAF9F6]"></span>
+              <div class="bg-white hairline-all p-4 sm:p-5 group-hover:border-[#1B365D] transition">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="font-mono-code text-xs font-semibold text-[#1B365D]">${c.cfpDeadline ? `截稿 ${c.cfpDeadline}` : `会期 ${c.nextDates}`}</span>
+                    <span class="px-1.5 py-0.5 text-[11px] font-mono-code ${c.orgType === 'university' ? 'bg-[#1B365D] text-white' : 'bg-[#FAF9F6] hairline-all text-[#1A1F2B]'}">${c.orgLabel}</span>
+                    <span class="text-xs text-[#4A5568]">${c.regionLabel} · ${c.language}</span>
+                    <span class="px-2 py-0.5 text-[11px] font-mono-code border ${badge.cls}">${badge.text}</span>
+                  </div>
+                  <button type="button" data-bookmark-id="${c.id}" title="收藏" class="bookmark-btn p-1 hover:bg-slate-100 text-[#4A5568] cursor-pointer">
+                    <i data-lucide="bookmark" class="w-4 h-4 ${saved ? 'fill-amber-500 text-amber-500' : ''}"></i>
+                  </button>
+                </div>
+                <div class="flex flex-col md:flex-row md:items-baseline justify-between gap-2">
+                  <h3 class="font-serif-academic text-lg font-bold text-[#1A1F2B] group-hover:text-[#1B365D]">${c.acronym} — ${c.name}</h3>
+                  <span class="text-xs font-mono-code text-[#4A5568] shrink-0">📍 ${c.nextVenue}</span>
+                </div>
+                <p class="text-xs text-[#4A5568] mt-1.5">2027 主题：${c.nextThemeZh}（<em>${c.nextThemeOrig}</em>）</p>
+                <div class="mt-3 pt-2.5 hairline-t flex flex-wrap items-center justify-between gap-2 text-xs">
+                  <span class="text-[#4A5568]">顶尖学者：${(c.keynotes || []).slice(0, 3).join(' · ')}</span>
+                  <span class="font-medium text-[#1B365D] group-hover:underline">展开近 ${(c.pastEditions || []).length} 届分论坛目录与双语摘要（${totalSessions} 项）→</span>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        container.innerHTML = `<div class="pl-2 pt-2">${timelineHtml}</div>`;
+      }
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function openDrawer(confId) {
+      state.selectedId = confId;
+      renderDrawer();
+      document.getElementById('drawer-backdrop').classList.remove('hidden');
+      document.getElementById('reading-drawer').classList.remove('translate-x-full');
+    }
+
+    function closeDrawer() {
+      document.getElementById('drawer-backdrop').classList.add('hidden');
+      document.getElementById('reading-drawer').classList.add('translate-x-full');
+    }
+
+    window.applyShardDirectory = function(confId, year, sessions) {
+      if (!Array.isArray(sessions)) return 0;
+      const conf = CONFERENCES.find(c => c.id === confId);
+      if (!conf) return 0;
+      let ed = (conf.pastEditions || []).find(p => String(p.year) === String(year));
+      if (!ed) {
+        ed = { year: String(year), edition: `${conf.acronym} ${year}`, location: '', themeOrig: '', themeZh: '', programUrl: conf.officialUrl, programLabel: '官方日程页面', sessions: [] };
+        conf.pastEditions = conf.pastEditions || [];
+        conf.pastEditions.unshift(ed);
+      }
+      ed.sessions = sessions;
+      state.loadedShards[`${confId}_${year}`] = sessions.length;
+      if (state.selectedId === confId) renderDrawer();
+      showToast(`已加载 ${conf.acronym} (${year}) 完整目录：共 ${sessions.length} 条发言`);
+      return sessions.length;
+    };
+
+    async function fetchShardDirectory(confId, year) {
+      const candidates = [];
+      if (state.feedUrl && state.feedUrl.startsWith('https://')) {
+        const base = state.feedUrl.substring(0, state.feedUrl.lastIndexOf('/') + 1);
+        candidates.push(`${base}sessions_${confId}_${year}.json`);
+      }
+      if (window.location.protocol.startsWith('http')) {
+        candidates.push(`data/sessions_${confId}_${year}.json`);
+      }
+      for (const url of candidates) {
+        try {
+          const res = await fetch(url, { cache: 'no-store' });
+          if (!res.ok) continue;
+          const payload = await res.json();
+          const sessions = Array.isArray(payload) ? payload : (payload.sessions || []);
+          if (sessions.length > 0) {
+            window.applyShardDirectory(confId, year, sessions);
+            return true;
+          }
+        } catch (e) {}
+      }
+      showToast('未检测到本地/云端分片 JSON，可点击“导入本地目录”或通过官方完整归档查看');
+      return false;
+    }
+
+    function renderDrawer() {
+      if (!state.selectedId) return;
+      const conf = CONFERENCES.find(c => c.id === state.selectedId);
+      if (!conf) return;
+
+      const content = document.getElementById('drawer-content');
+      const saved = state.savedIds.includes(conf.id);
+      const badge = getLiveBadge(conf);
+      const googleSearchUrl = `https://www.google.com/search?q=${encodeURIComponent(conf.searchQuery || conf.acronym)}`;
+
+      const sq = (state.drawerSessionQuery || '').trim().toLowerCase();
+      const pastHtml = (conf.pastEditions || []).map(ed => {
+        const yearKey = `${conf.id}_${ed.year}`;
+        const isExpanded = state.expandedYears[yearKey] !== undefined ? state.expandedYears[yearKey] : true;
+        const allSessions = ed.sessions || [];
+        const filteredSessions = sq
+          ? allSessions.filter(s => `${s.type} ${s.speaker} ${s.titleOrig} ${s.titleZh} ${s.abstractOrig || ''} ${s.abstractZh || ''}`.toLowerCase().includes(sq))
+          : allSessions;
+        const shardCount = state.loadedShards[yearKey];
+
+        const sessionsHtml = filteredSessions.map((s, idx) => {
+          const absKey = `${yearKey}_${idx}`;
+          const hasAbstract = Boolean(s.abstractOrig || s.abstractZh);
+          const isAbsOpen = Boolean(state.expandedAbstracts[absKey]);
+
+          return `
+            <div class="p-3.5 bg-[#FAF9F6] hairline-all">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="px-1.5 py-0.5 text-[11px] font-mono-code font-medium bg-[#1B365D] text-white">${s.type}</span>
+                  <span class="text-xs font-medium text-[#1A1F2B]">${s.speaker}</span>
+                </div>
+                ${hasAbstract ? `
+                  <button type="button" data-toggle-abs="${absKey}" class="toggle-abs-btn inline-flex items-center gap-1 px-2 py-0.5 bg-white hairline-all hover:border-[#1B365D] text-[11px] font-medium text-[#1B365D] cursor-pointer">
+                    <i data-lucide="${isAbsOpen ? 'chevron-up' : 'file-text'}" class="w-3 h-3"></i>
+                    <span>${isAbsOpen ? '收起摘要' : '查看摘要 (双语)'}</span>
+                  </button>
+                ` : ''}
+              </div>
+              ${state.langMode === 'bilingual' ? `
+                <div class="font-serif-academic text-sm font-semibold text-[#1A1F2B] leading-snug">${s.titleOrig}</div>
+                <div class="text-xs sm:text-sm text-[#1B365D] font-medium mt-1">中文：${s.titleZh}</div>
+              ` : `
+                <div class="text-sm text-[#1B365D] font-semibold leading-snug">${s.titleZh}</div>
+              `}
+              ${hasAbstract && isAbsOpen ? `
+                <div class="mt-3 pt-2.5 hairline-t text-xs space-y-2">
+                  ${state.langMode === 'bilingual' && s.abstractOrig ? `<p class="text-[#4A5568] leading-relaxed"><strong class="text-[#1A1F2B]">Abstract:</strong> ${s.abstractOrig}</p>` : ''}
+                  ${s.abstractZh ? `<p class="text-[#1A1F2B] bg-white hairline-all p-2.5 leading-relaxed"><strong>中文摘要：</strong>${s.abstractZh}</p>` : ''}
+                </div>
+              ` : ''}
+            </div>
+          `;
+        }).join('');
+
+        return `
+          <div class="pb-6 mb-6 hairline-b last:border-b-0 last:pb-0 last:mb-0">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="font-mono-code text-xs font-semibold px-2 py-0.5 bg-[#1A1F2B] text-white">${ed.year}</span>
+                <span class="text-xs font-semibold text-[#1A1F2B]">${ed.edition}</span>
+                <span class="text-xs text-[#4A5568]">· ${ed.location}</span>
+              </div>
+              <a href="${ed.programUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-[#1B365D] hover:underline">
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                <span>${ed.programLabel}</span>
+              </a>
+            </div>
+            ${state.langMode === 'bilingual' ? `
+              <p class="font-serif-academic text-base font-semibold text-[#1A1F2B] leading-snug">${ed.themeOrig}</p>
+              <p class="text-sm font-medium text-[#1B365D] mt-1 mb-3">大会主题译文：${ed.themeZh}</p>
+            ` : `
+              <p class="text-sm font-semibold text-[#1B365D] mt-1 mb-3">大会主题：${ed.themeZh}</p>
+            `}
+
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+              <button type="button" data-toggle-year="${yearKey}" class="toggle-year-btn inline-flex items-center gap-1.5 text-xs font-semibold text-[#4A5568] hover:text-[#1B365D] cursor-pointer">
+                <i data-lucide="${isExpanded ? 'chevron-down' : 'chevron-right'}" class="w-3.5 h-3.5"></i>
+                <span>${isExpanded ? '收起' : '展开'}本届论文与发言人目录（显示 ${filteredSessions.length} / ${allSessions.length} 项${shardCount ? ' · 已载入完整分片' : ''}）</span>
+              </button>
+              <div class="flex items-center gap-1.5">
+                <button type="button" data-load-shard="${conf.id}|${ed.year}" class="load-shard-btn inline-flex items-center gap-1 px-2 py-1 bg-[#FAF9F6] hairline-all hover:border-[#1B365D] text-[11px] font-medium text-[#1B365D] cursor-pointer">
+                  <i data-lucide="download-cloud" class="w-3 h-3"></i>
+                  <span>拉取完整论文目录 JSON</span>
+                </button>
+                <label class="inline-flex items-center gap-1 px-2 py-1 bg-white hairline-all hover:border-[#1B365D] text-[11px] font-medium text-[#4A5568] cursor-pointer">
+                  <i data-lucide="upload" class="w-3 h-3"></i>
+                  <span>导入本地目录</span>
+                  <input type="file" accept=".json" data-import-shard="${conf.id}|${ed.year}" class="import-shard-input hidden" />
+                </label>
+              </div>
+            </div>
+
+            ${isExpanded ? `<div class="flex flex-col gap-2.5">${sessionsHtml}</div>` : ''}
+          </div>
+        `;
+      }).join('');
+
+      content.innerHTML = `
+        <div class="flex items-start justify-between gap-4 pb-4 hairline-b">
+          <div>
+            <div class="flex items-center gap-2 flex-wrap mb-1.5">
+              <span class="px-2 py-0.5 text-[11px] font-mono-code bg-[#1B365D] text-white">${conf.orgLabel}</span>
+              <span class="text-xs font-mono-code text-[#4A5568]">${conf.regionLabel} · ${conf.language}</span>
+              <span class="px-2 py-0.5 text-[11px] font-mono-code border ${badge.cls}">${badge.text}</span>
+            </div>
+            <h2 class="font-serif-academic text-xl sm:text-2xl font-bold text-[#1A1F2B] leading-snug">${conf.acronym} — ${conf.name}</h2>
+          </div>
+          <button type="button" id="close-drawer-btn" class="p-1.5 text-[#4A5568] hover:text-[#1A1F2B] hairline-all cursor-pointer" title="关闭阅读面板">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <div class="mt-4 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap items-center gap-2">
+            <a href="${conf.officialUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#1B365D] hover:bg-[#132847] text-white text-xs font-medium">
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              <span>访问官方会议主页</span>
+            </a>
+            <a href="${googleSearchUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#FAF9F6] hairline-all hover:border-[#1B365D] text-[#1A1F2B] text-xs font-medium">
+              <i data-lucide="globe" class="w-3.5 h-3.5"></i>
+              <span>实时检索最新动态</span>
+            </a>
+          </div>
+          <button type="button" id="drawer-bookmark-btn" class="inline-flex items-center gap-1.5 px-3 py-1.5 hairline-all text-xs font-medium cursor-pointer ${saved ? 'bg-amber-50 border-amber-300 text-amber-800' : 'bg-white text-[#1A1F2B] hover:bg-[#FAF9F6]'}">
+            <i data-lucide="bookmark" class="w-3.5 h-3.5 ${saved ? 'fill-amber-500 text-amber-500' : ''}"></i>
+            <span>${saved ? '已收藏' : '加入清单'}</span>
+          </button>
+        </div>
+
+        <div class="mt-5 p-4 bg-[#FAF9F6] hairline-all">
+          <div class="text-[11px] font-mono-code uppercase tracking-wider text-[#4A5568] mb-1.5">2027 UPCOMING EDITION &amp; KEYNOTES</div>
+          <div class="font-serif-academic text-base font-semibold text-[#1A1F2B]">${conf.nextThemeOrig}</div>
+          <div class="text-sm text-[#1B365D] font-medium mt-1">中文主题：${conf.nextThemeZh}</div>
+          <div class="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-[#4A5568]">
+            <div><strong class="text-[#1A1F2B]">会期：</strong>${conf.nextDates} ${conf.nextDatesNote ? `(${conf.nextDatesNote})` : ''}</div>
+            <div><strong class="text-[#1A1F2B]">地点：</strong>${conf.nextVenue}</div>
+          </div>
+          <div class="mt-1.5 text-xs text-[#4A5568]"><strong class="text-[#1A1F2B]">顶尖学者：</strong>${(conf.keynotes || []).join(' · ')}</div>
+          <div class="mt-1.5 text-xs text-[#14532D] font-medium">${conf.regStatusLabel}</div>
+        </div>
+
+        <div class="mt-7">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-5 hairline-b">
+            <div class="flex-1 min-w-[240px]">
+              <h3 class="font-serif-academic text-lg font-bold text-[#1A1F2B]">近三年已举办会议：单篇会议论文、发言人与单位目录</h3>
+              <p class="text-xs text-[#4A5568]">支持拉取脚本抓取的【单篇论文 / 每位发言人】完整目录 JSON 分片，或点击右上角直达官方论文集</p>
+              <div class="mt-2 relative max-w-sm">
+                <i data-lucide="search" class="w-3.5 h-3.5 text-[#4A5568] absolute left-2.5 top-1/2 -translate-y-1/2"></i>
+                <input id="drawer-session-search" type="text" value="${(state.drawerSessionQuery || '').replace(/"/g, '&quot;')}" placeholder="检索单篇论文题目、发言人、单位或摘要..." class="w-full pl-8 pr-2.5 py-1 text-xs bg-[#FAF9F6] hairline-all focus:outline-none focus:border-[#1B365D]" />
+              </div>
+            </div>
+            <div class="inline-flex bg-[#FAF9F6] hairline-all p-0.5">
+              <button type="button" id="mode-bilingual" class="px-2.5 py-1 text-xs font-medium cursor-pointer ${state.langMode === 'bilingual' ? 'bg-[#1B365D] text-white' : 'text-[#4A5568]'}">双语对照</button>
+              <button type="button" id="mode-zh" class="px-2.5 py-1 text-xs font-medium cursor-pointer ${state.langMode === 'zh' ? 'bg-[#1B365D] text-white' : 'text-[#4A5568]'}">仅看中文</button>
+            </div>
+          </div>
+          <div>${pastHtml}</div>
+        </div>
+      `;
+
+      document.getElementById('close-drawer-btn').addEventListener('click', closeDrawer);
+      document.getElementById('drawer-bookmark-btn').addEventListener('click', () => toggleBookmark(conf.id));
+      document.getElementById('mode-bilingual').addEventListener('click', () => {
+        state.langMode = 'bilingual';
+        renderDrawer();
+      });
+      document.getElementById('mode-zh').addEventListener('click', () => {
+        state.langMode = 'zh';
+        renderDrawer();
+      });
+      content.querySelectorAll('.toggle-year-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const key = btn.dataset.toggleYear;
+          const cur = state.expandedYears[key] !== undefined ? state.expandedYears[key] : true;
+          state.expandedYears[key] = !cur;
+          renderDrawer();
+        });
+      });
+      const dSearch = document.getElementById('drawer-session-search');
+      if (dSearch) {
+        dSearch.addEventListener('input', (e) => {
+          state.drawerSessionQuery = e.target.value;
+          renderDrawer();
+          const re = document.getElementById('drawer-session-search');
+          if (re) { re.focus(); re.setSelectionRange(re.value.length, re.value.length); }
+        });
+      }
+      content.querySelectorAll('.load-shard-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const [cid, yr] = btn.dataset.loadShard.split('|');
+          fetchShardDirectory(cid, yr);
+        });
+      });
+      content.querySelectorAll('.import-shard-input').forEach(inp => {
+        inp.addEventListener('change', (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const [cid, yr] = inp.dataset.importShard.split('|');
+          const reader = new FileReader();
+          reader.onload = () => {
+            try {
+              const parsed = JSON.parse(String(reader.result || '[]'));
+              const sessions = Array.isArray(parsed) ? parsed : (parsed.sessions || []);
+              window.applyShardDirectory(cid, yr, sessions);
+            } catch (err) {
+              showToast('JSON 格式解析失败，请确认文件为 sessions_*.json');
+            }
+          };
+          reader.readAsText(file, 'utf-8');
+        });
+      });
+      content.querySelectorAll('.toggle-abs-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const key = btn.dataset.toggleAbs;
+          state.expandedAbstracts[key] = !state.expandedAbstracts[key];
+          renderDrawer();
+        });
+      });
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function toggleBookmark(id) {
+      const idx = state.savedIds.indexOf(id);
+      if (idx >= 0) {
+        state.savedIds.splice(idx, 1);
+        showToast('已从投稿关注清单移除');
+      } else {
+        state.savedIds.push(id);
+        showToast('已加入我的投稿关注清单');
+      }
+      saveToStorage();
+      updateClockAndKPIs();
+      renderMainView();
+      if (state.selectedId === id) renderDrawer();
+    }
+
+    function openSyncModal() {
+      document.getElementById('feed-url-input').value = state.feedUrl;
+      document.getElementById('auto-fetch-checkbox').checked = state.autoFetchOnLoad;
+      document.getElementById('sync-modal-backdrop').classList.remove('hidden');
+    }
+
+    function closeSyncModal() {
+      document.getElementById('sync-modal-backdrop').classList.add('hidden');
+    }
+
+    function renderAll() {
+      updateClockAndKPIs();
+      renderMainView();
+      if (state.selectedId) renderDrawer();
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderAll();
+
+      if (state.lastRemoteSync) {
+        updateSyncStatusLabel(`上次自动抓取同步：${state.lastRemoteSync}`);
+      }
+      if (state.autoFetchOnLoad && state.feedUrl) {
+        window.fetchRemoteFeed(state.feedUrl);
+      }
+
+      document.getElementById('view-mode-tabs').addEventListener('click', (e) => {
+        const btn = e.target.closest('.view-tab');
+        if (!btn) return;
+        state.viewMode = btn.dataset.view;
+        document.querySelectorAll('.view-tab').forEach(b => {
+          const active = b.dataset.view === state.viewMode;
+          b.className = `view-tab inline-flex items-center gap-1.5 px-3 py-1.5 text-xs cursor-pointer ${active ? 'font-semibold bg-[#1B365D] text-white' : 'font-medium text-[#4A5568] hover:text-[#1A1F2B]'}`;
+        });
+        renderMainView();
+      });
+
+      document.getElementById('org-type-tabs').addEventListener('click', (e) => {
+        const btn = e.target.closest('.org-tab');
+        if (!btn) return;
+        state.orgType = btn.dataset.org;
+        document.querySelectorAll('.org-tab').forEach(b => {
+          const active = b.dataset.org === state.orgType;
+          b.className = `org-tab px-2.5 py-1.5 text-xs cursor-pointer ${active ? 'font-semibold bg-white text-[#1A1F2B] shadow-xs' : 'font-medium text-[#4A5568] hover:text-[#1A1F2B]'}`;
+        });
+        renderMainView();
+      });
+
+      document.getElementById('discipline-pills').addEventListener('click', (e) => {
+        const btn = e.target.closest('.discipline-pill');
+        if (!btn) return;
+        state.discipline = btn.dataset.discipline;
+        document.querySelectorAll('.discipline-pill').forEach(b => {
+          const active = b.dataset.discipline === state.discipline;
+          b.className = `discipline-pill px-2.5 py-1 text-xs font-medium cursor-pointer ${active ? 'bg-[#1B365D] text-white' : 'bg-[#FAF9F6] hairline-all text-[#4A5568] hover:text-[#1A1F2B]'}`;
+        });
+        renderMainView();
+      });
+
+      document.getElementById('region-pills').addEventListener('click', (e) => {
+        const btn = e.target.closest('.region-pill');
+        if (!btn) return;
+        state.region = btn.dataset.region;
+        document.querySelectorAll('.region-pill').forEach(b => {
+          const active = b.dataset.region === state.region;
+          b.className = `region-pill px-2.5 py-1 text-xs font-medium cursor-pointer ${active ? 'bg-[#1B365D] text-white' : 'bg-[#FAF9F6] hairline-all text-[#4A5568] hover:text-[#1A1F2B]'}`;
+        });
+        renderMainView();
+      });
+
+      document.getElementById('search-input').addEventListener('input', (e) => {
+        state.search = e.target.value;
+        renderMainView();
+      });
+      document.getElementById('status-filter').addEventListener('change', (e) => {
+        state.status = e.target.value;
+        renderMainView();
+      });
+
+      document.getElementById('main-view-container').addEventListener('click', (e) => {
+        const bmBtn = e.target.closest('.bookmark-btn');
+        if (bmBtn) {
+          e.stopPropagation();
+          toggleBookmark(bmBtn.dataset.bookmarkId);
+          return;
+        }
+        const row = e.target.closest('.conf-row');
+        if (row) {
+          openDrawer(row.dataset.confId);
+        }
+      });
+
+      document.getElementById('drawer-backdrop').addEventListener('click', closeDrawer);
+      document.getElementById('btn-auto-sync-modal').addEventListener('click', openSyncModal);
+      document.getElementById('close-sync-modal').addEventListener('click', closeSyncModal);
+      document.getElementById('btn-save-sync').addEventListener('click', () => {
+        state.feedUrl = document.getElementById('feed-url-input').value.trim();
+        state.autoFetchOnLoad = document.getElementById('auto-fetch-checkbox').checked;
+        saveSyncConfig();
+        closeSyncModal();
+        showToast('自动抓取配置已保存');
+      });
+      document.getElementById('btn-test-fetch').addEventListener('click', async () => {
+        state.feedUrl = document.getElementById('feed-url-input').value.trim();
+        state.autoFetchOnLoad = document.getElementById('auto-fetch-checkbox').checked;
+        saveSyncConfig();
+        closeSyncModal();
+        await window.fetchRemoteFeed(state.feedUrl);
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeDrawer();
+          closeSyncModal();
+        }
+      });
+
+      document.getElementById('btn-refresh-live').addEventListener('click', async () => {
+        renderAll();
+        if (state.feedUrl) {
+          await window.fetchRemoteFeed(state.feedUrl);
+        } else {
+          showToast('已刷新实时倒计时（如需远程自动抓取请点击“自动抓取源”配置）');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
