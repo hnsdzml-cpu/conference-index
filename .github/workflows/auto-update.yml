@@ -1,0 +1,28 @@
+name: Auto-Scrape Education Conferences
+on:
+  schedule:
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install poppler (pdftotext / pdftohtml for programme PDFs)
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - name: Run conference status scraper (latest.json)
+        run: python3 scripts/fetch_conferences.py
+      - name: Run full paper-directory crawlers (shards)
+        run: python3 scripts/crawl_shards.py
+      - name: Commit updated JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add www/data/
+          git diff --staged --quiet || git commit -m "chore: auto-update conference feed + full shards"
+          git push
